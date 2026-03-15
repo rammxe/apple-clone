@@ -1,0 +1,3711 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>apple clone-coding</title>
+
+    <!-- SF Pro 웹폰트 -->
+    <link
+      rel="stylesheet"
+      href="https://applesocial.s3.amazonaws.com/assets/styles/fonts/sanfrancisco/sanfranciscodisplay-regular-webfont.woff2"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div id="wrap">
+      <header id="header">
+        <nav class="gnb">
+          <ul class="container01">
+            <li>
+              <a href="#"
+                ><img src="img/Apple_logo_black.svg.png" alt="logo"
+              /></a>
+            </li>
+            <!-- 기존 메뉴들 -->
+            <li data-menu="store"><a href="#">스토어</a></li>
+            <li data-menu="mac"><a href="#">Mac</a></li>
+            <li data-menu="ipad"><a href="#">iPad</a></li>
+            <li data-menu="iphone"><a href="#">iPhone</a></li>
+            <li data-menu="watch"><a href="#">Watch</a></li>
+            <li data-menu="vision"><a href="#">Vision</a></li>
+            <li data-menu="airpods"><a href="#">AirPods</a></li>
+            <li data-menu="tv-home"><a href="#">TV 및 홈</a></li>
+            <li data-menu="entertainment"><a href="#">엔터테이먼트</a></li>
+            <li data-menu="accessories"><a href="#">액세서리</a></li>
+            <li data-menu="support"><a href="#">고객지원</a></li>
+
+            <li>
+              <a href="#"><img src="img/search.png" alt="search" /></a>
+            </li>
+            <li>
+              <a href="#"
+                ><img src="img/shopping-bag (1).png" alt="shooping-bag"
+              /></a>
+            </li>
+
+            <!-- 🔥 햄버거 버튼 추가 -->
+            <li class="menu-toggle">
+              <button class="hamburger" aria-label="메뉴">
+                <span></span>
+                <span></span>
+              </button>
+            </li>
+          </ul>
+
+          <!-- 🔽 서브메뉴 전체 래퍼 -->
+          <div class="nav-flyout">
+            <div class="flyout-bg"></div>
+            <div class="mega-menu" data-menu="store">
+              <div class="mega-inner">
+                <!-- 1열 -->
+                <div class="mega-col main">
+                  <span class="mega-title">쇼핑하기</span>
+                  <a href="#">선물 쇼핑하기</a>
+                  <a href="#">Mac</a>
+                  <a href="#">iPad</a>
+                  <a href="#">iPhone</a>
+                  <a href="#">Apple Watch</a>
+                  <a href="#">Apple Vision Pro</a>
+                  <a href="#">AirPods</a>
+                  <a href="#">액세서리</a>
+                </div>
+
+                <!-- 2열 -->
+                <div class="mega-col">
+                  <span class="mega-title">빠른 링크</span>
+                  <a href="#">매장 찾기</a>
+                  <a href="#">주문 상태</a>
+                  <a href="#">Apple Trade In</a>
+                  <a href="#">할부 방식</a>
+                  <a href="#">개인 맞춤 설정</a>
+                </div>
+
+                <!-- 3열 -->
+                <div class="mega-col">
+                  <span class="mega-title">특별 쇼핑하기</span>
+                  <a href="#">인증 리퍼비시 제품</a>
+                  <a href="#">교육</a>
+                  <a href="#">비즈니스</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="mega-menu" data-menu="mac">
+              <div class="mega-inner">
+                <!-- 1열 -->
+                <div class="mega-col main">
+                  <span class="mega-title">Mac 살펴보기</span>
+                  <a href="#">Mac 모두 살펴보기</a>
+                  <a href="#">MacBook Air</a>
+                  <a href="#">MacBook Pro</a>
+                  <a href="#">iMac</a>
+                  <a href="#">Mac mini</a>
+                  <a href="#">Mac Studio</a>
+                  <a href="#">Mac Pro</a>
+                  <a href="#">디스플레이</a>
+
+                  <div class="mega-sub-group">
+                    <a href="#">Mac 비교하기</a>
+                    <a href="#">PC에서 Mac으로 갈아타기</a>
+                  </div>
+                </div>
+
+                <!-- 2열 -->
+                <div class="mega-col">
+                  <span class="mega-title">Mac 쇼핑하기</span>
+                  <a href="#">Mac 쇼핑하기</a>
+                  <a href="#">Mac 액세서리</a>
+                  <a href="#">Apple Trade In</a>
+                  <a href="#">할부 방식</a>
+                  <a href="#">개인 맞춤 설정</a>
+                </div>
+
+                <!-- 3열 -->
+                <div class="mega-col">
+                  <span class="mega-title">그 외 Mac 관련 항목</span>
+                  <a href="#">Mac 지원</a>
+                  <a href="#">AppleCare +</a>
+                  <a href="#">macOS Tahoe</a>
+                  <a href="#">Apple Interlligence</a>
+                  <a href="#">Apple이 만든 앱</a>
+                  <a href="#">iPone으로 탁월하게</a>
+                  <a href="#">iCloud +</a>
+                  <a href="#">Mac과 비즈니스</a>
+                  <a href="#">교육</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="mega-menu" data-menu="ipad">
+              <div class="mega-inner">
+                <!-- 1열 -->
+                <div class="mega-col main">
+                  <span class="mega-title">iPad 살펴보기</span>
+                  <a href="#">iPad 모두 살펴보기</a>
+                  <a href="#">iPad Pro</a>
+                  <a href="#">iPad Air</a>
+                  <a href="#">iPad</a>
+                  <a href="#">iPad mini</a>
+                  <a href="#">Apple Pencil</a>
+                  <a href="#">키보드</a>
+
+                  <div class="mega-sub-group">
+                    <a href="#">iPad 비교하기</a>
+                  </div>
+                </div>
+
+                <!-- 2열 -->
+                <div class="mega-col">
+                  <span class="mega-title">iPad 쇼핑하기</span>
+                  <a href="#">iPad 쇼핑하기</a>
+                  <a href="#">iPad 액세서리</a>
+                  <a href="#">Apple Trade In</a>
+                  <a href="#">할부 방식</a>
+                  <a href="#">개인 맞춤 설정</a>
+                </div>
+
+                <!-- 3열 -->
+                <div class="mega-col">
+                  <span class="mega-title">그 외 iPad 관련 항목</span>
+                  <a href="#">iPad 지원</a>
+                  <a href="#">AppleCare +</a>
+                  <a href="#">iPadOS 26</a>
+                  <a href="#">Apple Interlligence</a>
+                  <a href="#">Apple이 만든 앱</a>
+                  <a href="#">iCloud +</a>
+                  <a href="#">교육</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="mega-menu" data-menu="iphone">
+              <div class="mega-inner">
+                <!-- 1열 -->
+                <div class="mega-col main">
+                  <span class="mega-title">iPhone 살펴보기</span>
+                  <a href="#">iPhone 모두 살펴보기</a>
+                  <a href="#">iPhone 17 Pro</a>
+                  <a href="#">iPhone Air</a>
+                  <a href="#">iPhone 17</a>
+                  <a href="#">iPhone 16</a>
+                  <a href="#">iPhone 16e</a>
+
+                  <div class="mega-sub-group">
+                    <a href="#">iPhone 비교하기</a>
+                    <a href="#">안드로이드에서 갈아타기</a>
+                  </div>
+                </div>
+
+                <!-- 2열 -->
+                <div class="mega-col">
+                  <span class="mega-title">iPhone 쇼핑하기</span>
+                  <a href="#">iPhone 쇼핑하기</a>
+                  <a href="#">iPhone 액세서리</a>
+                  <a href="#">Apple Trade In</a>
+                  <a href="#">할부 방식</a>
+                  <a href="#">개인 맞춤 설정</a>
+                </div>
+
+                <!-- 3열 -->
+                <div class="mega-col">
+                  <span class="mega-title">그 외 iPhone 관련 항목</span>
+                  <a href="#">iPhone 지원</a>
+                  <a href="#">AppleCare +</a>
+                  <a href="#">iOS 26</a>
+                  <a href="#">Apple Interlligence</a>
+                  <a href="#">Apple이 만든 앱</a>
+                  <a href="#">iPhone의 개인정보 보호</a>
+                  <a href="#">Mac으로 탁월하게</a>
+                  <a href="#">iCloud +</a>
+                  <a href="#">Apple 지갑, Apple Pay</a>
+                  <a href="#">Siri</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="mega-menu" data-menu="watch">
+              <div class="mega-inner">
+                <!-- 1열 -->
+                <div class="mega-col main">
+                  <span class="mega-title">Watch 살펴보기</span>
+                  <a href="#">Apple Watch 모두 살펴보기</a>
+                  <a href="#">Apple Watch Series 11</a>
+                  <a href="#">Apple Watch SE 3</a>
+                  <a href="#">Apple Watch Ultra 3</a>
+                  <a href="#">Apple Watch Nike</a>
+                  <a href="#">Apple Watch Hermès</a>
+
+                  <div class="mega-sub-group">
+                    <a href="#">Watch 비교하기</a>
+                    <a href="#">Apple Watch를 선택하는 이유</a>
+                  </div>
+                </div>
+
+                <!-- 2열 -->
+                <div class="mega-col">
+                  <span class="mega-title">Watch 쇼핑하기</span>
+                  <a href="#">Apple Watch 쇼핑하기</a>
+                  <a href="#">Apple Watch 밴드</a>
+                  <a href="#">Apple Watch 액세서리</a>
+                  <a href="#">Apple Trade In</a>
+                  <a href="#">할부 방식</a>
+                  <a href="#">개인 맞춤 설정</a>
+                </div>
+
+                <!-- 3열 -->
+                <div class="mega-col">
+                  <span class="mega-title">그 외 Watch 관련 항목</span>
+                  <a href="#">Apple Watch 지원</a>
+                  <a href="#">AppleCare +</a>
+                  <a href="#">WatchOS 26</a>
+                  <a href="#">Apple이 만든 앱</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="mega-menu" data-menu="vision">
+              <div class="mega-inner">
+                <!-- 1열 -->
+                <div class="mega-col main">
+                  <span class="mega-title">Vision 살펴보기</span>
+                  <a href="#">Apple Vision Pro 살펴보기</a>
+
+                  <div class="mega-sub-group">
+                    <a href="#">제품 사양</a>
+                  </div>
+                </div>
+
+                <!-- 2열 -->
+                <div class="mega-col">
+                  <span class="mega-title">Vision 쇼핑하기</span>
+                  <a href="#">Apple Vision Pro 쇼핑하기</a>
+                  <a href="#">Apple Vision Pro 액세서리</a>
+                  <a href="#">체험 예약하기</a>
+                  <a href="#">할부 방식</a>
+                  <a href="#">개인 맞춤 설정</a>
+                </div>
+
+                <!-- 3열 -->
+                <div class="mega-col">
+                  <span class="mega-title">그 외 Vision 관련 항목</span>
+                  <a href="#">Apple Vision Pro 지원</a>
+                  <a href="#">AppleCare +</a>
+                  <a href="#">VisionOS 26</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="mega-menu" data-menu="airpods">
+              <div class="mega-inner">
+                <!-- 1열 -->
+                <div class="mega-col main">
+                  <span class="mega-title">AirPods 살펴보기</span>
+                  <a href="#">AirPods 모두 살펴보기</a>
+                  <a href="#">AirPods 4</a>
+                  <a href="#">AirPods Pro 3</a>
+                  <a href="#">AirPods Max</a>
+
+                  <div class="mega-sub-group">
+                    <a href="#">AirPods 비교하기</a>
+                  </div>
+                </div>
+
+                <!-- 2열 -->
+                <div class="mega-col">
+                  <span class="mega-title">AirPods 쇼핑하기</span>
+                  <a href="#">AirPods 쇼핑하기</a>
+                  <a href="#">AirPods 액세서리</a>
+                </div>
+
+                <!-- 3열 -->
+                <div class="mega-col">
+                  <span class="mega-title">그 외 AirPods 관련 항목</span>
+                  <a href="#">AirPods 지원</a>
+                  <a href="#">AppleCare +</a>
+                  <a href="#">Apple Music</a>
+                </div>
+              </div>
+            </div>
+            <div class="mega-menu" data-menu="tv-home">
+              <div class="mega-inner">
+                <!-- 1열 -->
+                <div class="mega-col main">
+                  <span class="mega-title">TV 및 홈 살펴보기</span>
+                  <a href="#">TV 및 홈 살펴보기</a>
+                  <a href="#">Apple TV 4K</a>
+                </div>
+
+                <!-- 2열 -->
+                <div class="mega-col">
+                  <span class="mega-title">TV 및 홈 쇼핑하기</span>
+                  <a href="#">Apple TV 쇼핑하기</a>
+                  <a href="#">Siri Remote 쇼핑하기</a>
+                  <a href="#">TV 및 홈 액세서리</a>
+                </div>
+
+                <!-- 3열 -->
+                <div class="mega-col">
+                  <span class="mega-title">그 외 TV 및 홈 관련 항목</span>
+                  <a href="#">Apple TV 지원</a>
+                  <a href="#">Apple TV를 위한 AppleCare +</a>
+                  <a href="#">Apple TV 앱</a>
+                  <a href="#">Apple TV</a>
+                  <a href="#">홈 앱</a>
+                  <a href="#">Apple Music</a>
+                  <a href="#">Siri</a>
+                  <a href="#">AirPlay</a>
+                </div>
+              </div>
+            </div>
+            <div class="mega-menu" data-menu="entertainment">
+              <div class="mega-inner">
+                <!-- 1열 -->
+                <div class="mega-col main">
+                  <span class="mega-title">엔터테이먼트 살펴보기</span>
+                  <a href="#">엔터테이먼트 살펴보기</a>
+                  <a href="#">Apple One</a>
+                  <a href="#">Apple TV</a>
+                  <a href="#">Apple Music</a>
+                  <a href="#">Apple Arcade</a>
+                  <a href="#">Apple 팟캐스트</a>
+                  <a href="#">Apple Books</a>
+                  <a href="#">App Store</a>
+                </div>
+
+                <!-- 2열 -->
+                <div class="mega-col">
+                  <span class="mega-title">지원</span>
+                  <a href="#">Apple TV 지원</a>
+                  <a href="#">Apple Music 지원</a>
+                </div>
+              </div>
+            </div>
+            <div class="mega-menu" data-menu="accessories">
+              <div class="mega-inner">
+                <!-- 1열 -->
+                <div class="mega-col main">
+                  <span class="mega-title">액세서리 쇼핑하기</span>
+                  <a href="#">액세서리 모두 쇼핑하기</a>
+                  <a href="#">Mac</a>
+                  <a href="#">iPad</a>
+                  <a href="#">iPhone</a>
+                  <a href="#">Apple Watch</a>
+                  <a href="#">Apple Vision Pro</a>
+                  <a href="#">AirPods</a>
+                  <a href="#">TV 및 홈</a>
+                </div>
+
+                <!-- 2열 -->
+                <div class="mega-col">
+                  <span class="mega-title">액세서리 살펴보기</span>
+                  <a href="#">Apple 제작 상품</a>
+                  <a href="#">Beats</a>
+                  <a href="#">Air Tag</a>
+                </div>
+              </div>
+            </div>
+            <div class="mega-menu" data-menu="support">
+              <div class="mega-inner">
+                <!-- 1열 -->
+                <div class="mega-col main">
+                  <span class="mega-title">지원 상황 살펴보기</span>
+                  <a href="#">iPhone</a>
+                  <a href="#">Mac</a>
+                  <a href="#">iPad</a>
+                  <a href="#">Watch</a>
+                  <a href="#">Apple Vision pro</a>
+                  <a href="#">AirPods</a>
+                  <a href="#">Music</a>
+                  <a href="#">Tv</a>
+
+                  <div class="mega-sub-group">
+                    <a href="#">지원 상황 살펴보기</a>
+                  </div>
+                </div>
+
+                <!-- 2열 -->
+                <div class="mega-col">
+                  <span class="mega-title">도움 받기</span>
+                  <a href="#">커뮤니티</a>
+                  <a href="#">보장 상태 확인하기</a>
+                  <a href="#">Genius Bar</a>
+                  <a href="#">수리</a>
+                </div>
+
+                <!-- 3열 -->
+                <div class="mega-col">
+                  <span class="mega-title">유용한 주제</span>
+                  <a href="#">AppleCare + 구입하기</a>
+                  <a href="#">Apple 계정 및 암호</a>
+                  <a href="#">청구 및 구독</a>
+                  <a href="#">손쉬운 사용</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </nav>
+      </header>
+
+      <!-- 🔥 모바일 메뉴 -->
+      <div class="mobile-menu">
+        <!-- 메인 패널 -->
+        <div class="main-panel">
+          <ul class="mobile-nav">
+            <li>
+              <a href="#" class="submenu-trigger" data-panel="store">
+                <span>스토어</span>
+                <i class="fa-solid fa-chevron-right"></i>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="submenu-trigger" data-panel="mac">
+                <span>Mac</span>
+                <i class="fa-solid fa-chevron-right"></i>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="submenu-trigger" data-panel="ipad">
+                <span>iPad</span>
+                <i class="fa-solid fa-chevron-right"></i>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="submenu-trigger" data-panel="iphone">
+                <span>iPhone</span>
+                <i class="fa-solid fa-chevron-right"></i>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="submenu-trigger" data-panel="watch">
+                <span>Watch</span>
+                <i class="fa-solid fa-chevron-right"></i>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="submenu-trigger" data-panel="vision">
+                <span>Vision</span>
+                <i class="fa-solid fa-chevron-right"></i>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="submenu-trigger" data-panel="airpods">
+                <span>AirPods</span>
+                <i class="fa-solid fa-chevron-right"></i>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="submenu-trigger" data-panel="tv">
+                <span>TV 및 홈</span>
+                <i class="fa-solid fa-chevron-right"></i>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="submenu-trigger" data-panel="entertainment">
+                <span>엔터테인먼트</span>
+                <i class="fa-solid fa-chevron-right"></i>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="submenu-trigger" data-panel="accessories">
+                <span>액세서리</span>
+                <i class="fa-solid fa-chevron-right"></i>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="submenu-trigger" data-panel="support">
+                <span>고객지원</span>
+                <i class="fa-solid fa-chevron-right"></i>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- 스토어 서브 패널 -->
+        <div class="sub-panel" data-panel="store">
+          <div class="sub-header">
+            <button class="back-btn">
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+          </div>
+          <div class="sub-content">
+            <div class="section-main">
+              <a href="#">최신 제품 쇼핑하기</a>
+              <a href="#">Mac</a>
+              <a href="#">iPad</a>
+              <a href="#">iPhone</a>
+              <a href="#">Apple Watch</a>
+              <a href="#">Apple Vision Pro</a>
+              <a href="#">AirPods</a>
+              <a href="#">액세서리</a>
+            </div>
+
+            <ul class="sub-grid-all">
+              <li class="grid-section">
+                <span class="section-title">빠른 링크</span>
+                <a href="#">주문 상태</a>
+                <a href="#">Apple Trade In</a>
+                <a href="#">할부 방식</a>
+                <a href="#">개인 맞춤 설정</a>
+              </li>
+
+              <li class="grid-section">
+                <span class="section-title">특별 할인 쇼핑하기</span>
+                <a href="#">인증 리퍼비시 제품</a>
+                <a href="#">교육</a>
+                <a href="#">비즈니스</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Mac 서브 패널 -->
+        <div class="sub-panel" data-panel="mac">
+          <div class="sub-header">
+            <button class="back-btn">
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+          </div>
+          <div class="sub-content">
+            <div class="section-main">
+              <a href="#">Mac 모두 살펴보기</a>
+              <a href="#">MacBook Air</a>
+              <a href="#">MacBook Pro</a>
+              <a href="#">iMac</a>
+              <a href="#">Mac mini</a>
+              <a href="#">Mac Studio</a>
+              <a href="#">Mac Pro</a>
+              <a href="#">디스플레이</a>
+              <div class="sub-links">
+                <a href="#">Mac 비교하기</a>
+                <a href="#">PC에서 Mac으로 갈아타기</a>
+              </div>
+            </div>
+
+            <ul class="sub-grid-all">
+              <li class="grid-section">
+                <span class="section-title">Mac 쇼핑하기</span>
+                <a href="#">Mac 쇼핑하기</a>
+                <a href="#">Mac 액세서리</a>
+                <a href="#">Apple Trade In</a>
+                <a href="#">할부 방식</a>
+                <a href="#">개인 맞춤 설정</a>
+              </li>
+
+              <li class="grid-section">
+                <span class="section-title">그 외 Mac 관련 항목</span>
+                <a href="#">Mac 지원</a>
+                <a href="#">AppleCare+</a>
+                <a href="#">macOS Tahoe</a>
+                <a href="#">Apple Intelligence</a>
+                <a href="#">Apple이 만든 앱</a>
+                <a href="#">iPhone으로 탁월하게</a>
+                <a href="#">iCloud +</a>
+                <a href="#">Mac과 비즈니스</a>
+                <a href="#">교육</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- iPad 서브 패널 -->
+        <div class="sub-panel" data-panel="ipad">
+          <div class="sub-header">
+            <button class="back-btn">
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+          </div>
+          <div class="sub-content">
+            <div class="section-main">
+              <a href="#">iPad 모두 살펴보기</a>
+              <a href="#">iPad Pro</a>
+              <a href="#">iPad Air</a>
+              <a href="#">iPad</a>
+              <a href="#">iPad mini</a>
+              <a href="#">Apple Pencil</a>
+              <a href="#">키보드</a>
+              <div class="sub-links"><a href="#">iPad 비교하기</a></div>
+            </div>
+
+            <ul class="sub-grid-all">
+              <li class="grid-section">
+                <span class="section-title">iPad 쇼핑하기</span>
+                <a href="#">iPad 쇼핑하기</a>
+                <a href="#">iPad 액세서리</a>
+                <a href="#">Apple Trade In</a>
+                <a href="#">할부 방식</a>
+                <a href="#">개인 맞춤 설정</a>
+              </li>
+
+              <li class="grid-section">
+                <span class="section-title">그 외 iPad 관련 항목</span>
+                <a href="#">iPad 지원</a>
+                <a href="#">AppleCare +</a>
+                <a href="#">iPadOS 26</a>
+                <a href="#">Apple Intelligence</a>
+                <a href="#">Apple이 만든 앱</a>
+                <a href="#">iCloud +</a>
+                <a href="#">교육</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- iPhone 서브 패널 -->
+        <div class="sub-panel" data-panel="iphone">
+          <div class="sub-header">
+            <button class="back-btn">
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+          </div>
+          <div class="sub-content">
+            <div class="section-main">
+              <a href="#">iPhone 모두 살펴보기</a>
+              <a href="#">iPhone 17 Pro</a>
+              <a href="#">iPhone Air</a>
+              <a href="#">iPhone 17</a>
+              <a href="#">iPhone 16</a>
+              <a href="#">iPhone 16e</a>
+              <div class="sub-links">
+                <a href="#">iPhone 비교하기</a>
+                <a href="#">안드로이드에서 갈아타기</a>
+              </div>
+            </div>
+
+            <ul class="sub-grid-all">
+              <li class="grid-section">
+                <span class="section-title">iPhone 쇼핑하기</span>
+                <a href="#">iPhone 쇼핑하기</a>
+                <a href="#">iPhone 액세서리</a>
+                <a href="#">Apple Trade In</a>
+                <a href="#">할부 방식</a>
+                <a href="#">개인 맞춤 설정</a>
+              </li>
+
+              <li class="grid-section">
+                <span class="section-title">그 외 iPhone 관련 항목</span>
+                <a href="#">iPhone 지원</a>
+                <a href="#">AppleCare+</a>
+                <a href="#">iOS 26</a>
+                <a href="#">Apple Intelligence</a>
+                <a href="#">Apple이 만든 앱</a>
+                <a href="#">iPhone의 개인정보 보호</a>
+                <a href="#">Mac으로 탁월하게</a>
+                <a href="#">iCloud+</a>
+                <a href="#">Apple 지갑, Apple Pay</a>
+                <a href="#">Siri</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Watch 서브 패널 -->
+        <div class="sub-panel" data-panel="watch">
+          <div class="sub-header">
+            <button class="back-btn">
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+          </div>
+          <div class="sub-content">
+            <div class="section-main">
+              <a href="#">Apple Watch 모두 살펴보기</a>
+              <a href="#">Apple Watch Series 11</a>
+              <a href="#">Apple Watch SE 3</a>
+              <a href="#">Apple Watch Ultra 3</a>
+              <a href="#">Apple Watch Nike</a>
+              <a href="#">Apple Watch Hermès</a>
+              <div class="sub-links">
+                <a href="#">Watch 비교하기</a>
+                <a href="#">Apple Watch를 선택하는 이유</a>
+              </div>
+            </div>
+
+            <ul class="sub-grid-all">
+              <li class="grid-section">
+                <span class="section-title">Watch 쇼핑하기</span>
+                <a href="#">Apple Watch 쇼핑하기</a>
+                <a href="#">Apple Watch 밴드</a>
+                <a href="#">Apple Watch 액세서리</a>
+                <a href="#">Apple Trade In</a>
+                <a href="#">할부 방식</a>
+                <a href="#">개인 맞춤 설정</a>
+              </li>
+
+              <li class="grid-section">
+                <span class="section-title">그 외 Watch 관련 항목</span>
+                <a href="#">Apple Watch 지원</a>
+                <a href="#">AppleCare+</a>
+                <a href="#">WatchOS 26</a>
+                <a href="#">Apple이 만든 앱</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Vision 서브 패널 -->
+        <div class="sub-panel" data-panel="vision">
+          <div class="sub-header">
+            <button class="back-btn">
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+          </div>
+          <div class="sub-content">
+            <div class="section-main">
+              <a href="#">Apple Vision Pro 살펴보기</a>
+              <div class="sub-links"><a href="#">제품 사양</a></div>
+            </div>
+
+            <ul class="sub-grid-all">
+              <li class="grid-section">
+                <span class="section-title">Vision 쇼핑하기</span>
+                <a href="#">Apple Vision Pro 쇼핑하기</a>
+                <a href="#">Apple Vision Pro 액세서리</a>
+                <a href="#">체험 예약하기</a>
+                <a href="#">할부 방식</a>
+                <a href="#">개인 맞춤 설정</a>
+              </li>
+
+              <li class="grid-section">
+                <span class="section-title">그 외 Vision 관련 항목</span>
+                <a href="#">Apple Vision Pro 지원</a>
+                <a href="#">AppleCare+</a>
+                <a href="#">VisionOS 26</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- AirPods 서브 패널 -->
+        <div class="sub-panel" data-panel="airpods">
+          <div class="sub-header">
+            <button class="back-btn">
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+          </div>
+          <div class="sub-content">
+            <div class="section-main">
+              <a href="#">AirPods 모두 살펴보기</a>
+              <a href="#">AirPods 4</a>
+              <a href="#">AirPods Pro 3</a>
+              <a href="#">AirPods Max</a>
+              <div class="sub-links">
+                <a href="#">AirPods 비교하기</a>
+              </div>
+            </div>
+
+            <ul class="sub-grid-all">
+              <li class="grid-section">
+                <span class="section-title">AirPods 쇼핑하기</span>
+                <a href="#">AirPods 쇼핑하기</a>
+                <a href="#">AirPods 액세서리</a>
+              </li>
+
+              <li class="grid-section">
+                <span class="section-title">그 외 AirPods 관련 항목</span>
+                <a href="#">AirPods 지원</a>
+                <a href="#">AppleCare+</a>
+                <a href="#">Apple Music</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- TV 및 홈 서브 패널 -->
+        <div class="sub-panel" data-panel="tv">
+          <div class="sub-header">
+            <button class="back-btn">
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+          </div>
+
+          <div class="sub-content">
+            <div class="section-main">
+              <a href="#">TV 및 홈 살펴보기</a>
+              <a href="#">Apple TV 4K</a>
+            </div>
+
+            <ul class="sub-grid-all">
+              <li class="grid-section">
+                <span class="section-title">TV 및 홈 쇼핑하기</span>
+                <a href="#">Apple TV 4K 쇼핑하기</a>
+                <a href="#">Siri Remote 쇼핑하기</a>
+                <a href="#">TV 및 홈 액세서리</a>
+              </li>
+
+              <li class="grid-section">
+                <span class="section-title">그 외 TV 및 홈 관련 항목</span>
+                <a href="#">Apple TV 지원</a>
+                <a href="#">Apple TV를 위한 AppleCare+</a>
+                <a href="#">Apple TV 앱</a>
+                <a href="#">Apple TV</a>
+                <a href="#">홈 앱</a>
+                <a href="#">Apple Music</a>
+                <a href="#">Siri</a>
+                <a href="#">AirPlay</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 엔터테인먼트 서브 패널 -->
+        <div class="sub-panel" data-panel="entertainment">
+          <div class="sub-header">
+            <button class="back-btn">
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+          </div>
+          <div class="sub-content">
+            <div class="section-main">
+              <a href="#">엔터테인먼트 살펴보기</a>
+              <a href="#">Apple One</a>
+              <a href="#">Apple TV</a>
+              <a href="#">Apple Music</a>
+              <a href="#">Apple Arcade</a>
+              <a href="#">Apple 팟캐스트</a>
+              <a href="#">Apple Books</a>
+              <a href="#">App Store</a>
+            </div>
+
+            <ul class="sub-grid-all">
+              <li class="grid-section">
+                <span class="section-title">지원</span>
+                <a href="#">Apple TV 지원</a>
+                <a href="#">Apple Music 지원</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 액세서리 서브 패널 -->
+        <div class="sub-panel" data-panel="accessories">
+          <div class="sub-header">
+            <button class="back-btn">
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+          </div>
+          <div class="sub-content">
+            <div class="section-main">
+              <a href="#">액세서리 모두 쇼핑하기</a>
+              <a href="#">Mac</a>
+              <a href="#">iPad</a>
+              <a href="#">iPhone</a>
+              <a href="#">Apple Watch</a>
+              <a href="#">Apple Vision Pro</a>
+              <a href="#">AirPods</a>
+              <a href="#">TV 및 홈</a>
+            </div>
+
+            <ul class="sub-grid-all">
+              <li class="grid-section">
+                <span class="section-title">액세서리 살펴보기</span>
+                <a href="#">Apple 제작 상품</a>
+                <a href="#">Beats</a>
+                <a href="#">AirTag</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 고객지원 서브 패널 -->
+        <div class="sub-panel" data-panel="support">
+          <div class="sub-header">
+            <button class="back-btn">
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+          </div>
+          <div class="sub-content">
+            <div class="section-main">
+              <a href="#">iPhone</a>
+              <a href="#">Mac</a>
+              <a href="#">iPad</a>
+              <a href="#">Watch</a>
+              <a href="#">Apple Vision Pro</a>
+              <a href="#">AirPods</a>
+              <a href="#">Music</a>
+              <a href="#">TV</a>
+              <div class="sub-links"><a href="#">지원 상황 살펴보기</a></div>
+            </div>
+
+            <ul class="sub-grid-all">
+              <li class="grid-section">
+                <span class="section-title">도움 받기</span>
+                <a href="#">커뮤니티</a>
+                <a href="#">보장 상태 확인하기</a>
+                <a href="#">Genius Bar</a>
+                <a href="#">수리</a>
+              </li>
+
+              <li class="grid-section">
+                <span class="section-title">유용한 주제</span>
+                <a href="#">AppleCare+ 구입하기</a>
+                <a href="#">Apple 계정 및 암호</a>
+                <a href="#">청구 및 구독</a>
+                <a href="#">손쉬운 사용</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <!--  배경 + 블러 -->
+      <div class="nav-backdrop">
+        <div class="nav-blur"></div>
+      </div>
+
+      <!-- container02 -->
+      <div class="container02">
+        <div class="ribbon-content">
+          <p>
+            이제 최소 결제 금액 조건 충족 시 제휴 신용카드로 최대 24개월 무이자
+            할부 결제 가능.
+            <a href="#">더 알아보기<i class="fa-solid fa-angle-right"></i> </a>
+          </p>
+        </div>
+      </div>
+
+      <!-- container03 -->
+      <div class="container03">
+        <div class="product-list-wrap">
+          <div class="viewport-content"><h2>iPhone</h2></div>
+          <div class="viewport-content">
+            <ul>
+              <li>
+                <a href="#">
+                  <picture>
+                    <!-- 1. 모바일 (734px 이하) -->
+                    <source
+                      srcset="img/nav_iphone_17pro__d60uog2c064i_small.png"
+                      media="(max-width:734px)"
+                    />
+
+                    <!-- 최종 폴백 -->
+                    <img
+                      src="img/nav_iphone_17pro__d60uog2c064i_large.png"
+                      alt="iphone17pro"
+                    />
+                  </picture>
+
+                  <p class="name">iPhone 17 Pro <span class="new">New</span></p>
+                </a>
+              </li>
+              <li>
+                <a href="#">
+                  <picture>
+                    <!-- 1. 모바일 (734px 이하) -->
+                    <source
+                      srcset="img/nav_iphone_air__bbj6j2c39efm_small.png"
+                      media="(max-width:734px)"
+                    />
+
+                    <!-- 최종 폴백 -->
+                    <img
+                      src="img/nav_iphone_air__bbj6j2c39efm_large.png"
+                      alt="iphoneair"
+                    />
+                  </picture>
+
+                  <p class="name">iPhone Air <span class="new">New</span></p>
+                </a>
+              </li>
+              <li>
+                <a href="#">
+                  <picture>
+                    <!-- 1. 모바일 (734px 이하) -->
+                    <source
+                      srcset="img/nav_iphone_17__ffxyxejeezqm_small.png"
+                      media="(max-width:734px)"
+                    />
+
+                    <!-- 최종 폴백 -->
+                    <img
+                      src="img/nav_iphone_17__ffxyxejeezqm_large.png"
+                      alt="iphone17"
+                    />
+                  </picture>
+
+                  <p class="name">iPhone 17 <span class="new">New</span></p>
+                </a>
+              </li>
+              <li>
+                <a href="#">
+                  <picture>
+                    <!-- 1. 모바일 (734px 이하) -->
+                    <source
+                      srcset="img/nav_iphone_16__kcscr25z9num_small.png"
+                      media="(max-width:734px)"
+                    />
+
+                    <!-- 최종 폴백 -->
+                    <img
+                      src="img/nav_iphone_16__kcscr25z9num_large.png"
+                      alt="iphone16"
+                    />
+                  </picture>
+
+                  <p class="name">iPhone 16</p>
+                </a>
+              </li>
+              <li>
+                <a href="#">
+                  <picture>
+                    <!-- 1. 모바일 (734px 이하) -->
+                    <source
+                      srcset="img/nav_iphone_16e__3qxl86zrk0yq_small.png"
+                      media="(max-width:734px)"
+                    />
+
+                    <!-- 최종 폴백 -->
+                    <img
+                      src="img/nav_iphone_16e__3qxl86zrk0yq_large.png"
+                      alt="iphone16e"
+                    />
+                  </picture>
+                  <p class="name">iPhone 16e</p>
+                </a>
+              </li>
+              <li>
+                <a href="#">
+                  <picture>
+                    <!-- 1. 모바일 (734px 이하) -->
+                    <source
+                      srcset="img/nav_compare__fka067e4fgq6_small.png"
+                      media="(max-width:734px)"
+                    />
+
+                    <!-- 최종 폴백 -->
+                    <img
+                      src="img/nav_compare__fka067e4fgq6_large.png"
+                      alt="비교하기"
+                    />
+                  </picture>
+                  <p class="name">비교하기</p>
+                </a>
+              </li>
+              <li>
+                <a href="#">
+                  <picture>
+                    <!-- 1. 모바일 (734px 이하) -->
+                    <source
+                      srcset="img/nav_accessories__e5zgfl9e0vwy_small.png"
+                      media="(max-width:734px)"
+                    />
+
+                    <!-- 최종 폴백 -->
+                    <img
+                      src="img/nav_accessories__e5zgfl9e0vwy_large.png"
+                      alt="액세서리"
+                    />
+                  </picture>
+
+                  <p class="name">액세서리</p>
+                </a>
+              </li>
+              <li>
+                <a href="#">
+                  <picture>
+                    <!-- 1. 모바일 (734px 이하) -->
+                    <source
+                      srcset="img/nav_shop__ehl4csfdphg2_small.png"
+                      media="(max-width:734px)"
+                    />
+
+                    <!-- 최종 폴백 -->
+                    <img
+                      src="img/nav_shop__ehl4csfdphg2_large.png"
+                      alt="쇼핑하기"
+                    />
+                  </picture>
+
+                  <p class="name">쇼핑하기</p>
+                </a>
+              </li>
+              <li>
+                <a href="#">
+                  <img src="img/nav_ios__efygxkc3oqs2_large.png" alt="ios" />
+                  <p class="name">iOS</p>
+                </a>
+              </li>
+            </ul>
+            <!-- 이전 버튼 -->
+            <button class="con03-scroll-btn prev" aria-label="이전">
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+
+            <!-- 다음 버튼 -->
+            <button class="con03-scroll-btn next" aria-label="다음">
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- container04 -->
+      <div class="container04">
+        <div class="viewport-content">
+          <div class="text04">
+            <h2>라인업 살펴보기.</h2>
+            <p>
+              <a href="#"
+                >전체 모델 비교하기 <i class="fa-solid fa-angle-right"></i
+              ></a>
+            </p>
+          </div>
+        </div>
+        <div class="scroll-gallery-wrapper">
+          <div class="item_container">
+            <div class="conbox">
+              <ul>
+                <!-- iphone 17pro -->
+                <li>
+                  <div class="con04img">
+                    <a href="#">
+                      <img
+                        src="img/iphone_17pro__0s6piftg70ym_large.jpg"
+                        alt="17pro"
+                      />
+                    </a>
+                  </div>
+
+                  <div class="box">
+                    <div class="color-swatches">
+                      <div class="orange"></div>
+                      <div class="deep"></div>
+                      <div class="silver"></div>
+                    </div>
+                    <span class="product-tag">New</span>
+                    <h3>iPhone 17 Pro</h3>
+                    <p class="txt">
+                      궁극의 성능 및 배터리 사용<br />
+                      시간을 위한 혁신적인 디자인.
+                    </p>
+                    <p class="price">₩1,790,000부터</p>
+                    <div class="btn">
+                      <p class="btn01"><a href="#">더 알아보기</a></p>
+                      <p class="btn02">
+                        <a href="#"
+                          >구입하기 <i class="fa-solid fa-angle-right"></i
+                        ></a>
+                      </p>
+                    </div>
+                  </div>
+                </li>
+
+                <!-- ipone air -->
+                <li>
+                  <div class="con04img">
+                    <a href="#">
+                      <img
+                        src="img/iphone_air__f0t56fef3oey_large.jpg"
+                        alt="16air"
+                      />
+                    </a>
+                  </div>
+
+                  <div class="box">
+                    <div class="color-swatches">
+                      <div class="sky"></div>
+                      <div class="gold"></div>
+                      <div class="cloud"></div>
+                      <div class="spaceblack"></div>
+                    </div>
+                    <span class="product-tag">New</span>
+                    <h3>iPhone Air</h3>
+                    <p class="txt">
+                      역대 가장 얇은 iPhone.<br />
+                      역량은 프로급.
+                    </p>
+                    <p class="price">₩1,590,000부터</p>
+                    <div class="btn">
+                      <p class="btn01"><a href="#">더 알아보기</a></p>
+                      <p class="btn02">
+                        <a href="#"
+                          >구입하기 <i class="fa-solid fa-angle-right"></i
+                        ></a>
+                      </p>
+                    </div>
+                  </div>
+                </li>
+
+                <!-- ipone 17 -->
+                <li>
+                  <div class="con04img">
+                    <a href="#">
+                      <img
+                        src="img/iphone_17__ck7zzemcw37m_large.jpg"
+                        alt="17"
+                      />
+                    </a>
+                  </div>
+
+                  <div class="box">
+                    <div class="color-swatches">
+                      <div class="lavender"></div>
+                      <div class="sage"></div>
+                      <div class="mist"></div>
+                      <div class="white"></div>
+                      <div class="black"></div>
+                    </div>
+                    <span class="product-tag">New</span>
+                    <h3>iPhone 17</h3>
+                    <p class="txt">
+                      더욱더 경쾌하게. <br />
+                      더욱더 견고하게.
+                    </p>
+                    <p class="price">₩1,290,000부터</p>
+                    <div class="btn">
+                      <p class="btn01"><a href="#">더 알아보기</a></p>
+                      <p class="btn02">
+                        <a href="#"
+                          >구입하기 <i class="fa-solid fa-angle-right"></i
+                        ></a>
+                      </p>
+                    </div>
+                  </div>
+                </li>
+
+                <!-- ipone 16 -->
+                <li>
+                  <div class="con04img">
+                    <a href="#">
+                      <img
+                        src="img/iphone_16__drr03yfz644m_large.jpg"
+                        alt="16"
+                      />
+                    </a>
+                  </div>
+
+                  <div class="box">
+                    <div class="color-swatches">
+                      <div class="ultramarine"></div>
+                      <div class="teal"></div>
+                      <div class="pink"></div>
+                      <div class="white"></div>
+                      <div class="black"></div>
+                    </div>
+                    <span class="product-tag"></span>
+                    <h3>iPhone 16</h3>
+                    <p class="txt">
+                      놀라운 성능. <br />
+                      견고한 디자인.
+                    </p>
+                    <p class="price">₩1,150,000부터</p>
+                    <div class="btn">
+                      <p class="btn01"><a href="#">더 알아보기</a></p>
+                      <p class="btn02">
+                        <a href="#"
+                          >구입하기 <i class="fa-solid fa-angle-right"></i
+                        ></a>
+                      </p>
+                    </div>
+                  </div>
+                </li>
+
+                <!-- ipone 16e -->
+                <li>
+                  <div class="con04img">
+                    <a href="#">
+                      <img
+                        src="img/iphone_16e__dar81seif0cy_large.jpg"
+                        alt="16e"
+                      />
+                    </a>
+                  </div>
+
+                  <div class="box">
+                    <div class="color-swatches">
+                      <div class="ultramarine"></div>
+                      <div class="white"></div>
+                      <div class="black"></div>
+                    </div>
+                    <span class="product-tag"></span>
+                    <h3>iPhone 16e</h3>
+                    <p class="txt">
+                      매력 만점. <br />
+                      실속 만점.
+                    </p>
+                    <p class="price">₩990,000부터</p>
+                    <div class="btn">
+                      <p class="btn01"><a href="#">더 알아보기</a></p>
+                      <p class="btn02">
+                        <a href="#"
+                          >구입하기 <i class="fa-solid fa-angle-right"></i
+                        ></a>
+                      </p>
+                    </div>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="scroll-controls">
+            <ul class="scroll-btn-wrapper">
+              <li>
+                <button class="scroll-btn prev" aria-label="이전">
+                  <i class="fa-solid fa-chevron-left"></i>
+                </button>
+              </li>
+              <li>
+                <button class="scroll-btn next" aria-label="다음">
+                  <i class="fa-solid fa-chevron-right"></i>
+                </button>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- container05 -->
+      <div class="container05">
+        <div class="viewport-content">
+          <div class="text05">
+            <h2>보다 자세히 들여다보기.</h2>
+          </div>
+
+          <div class="imgbox">
+            <a href="#">
+              <div class="imgbox-inner">
+                <picture>
+                  <!-- 1. 모바일 (734px 이하) -->
+                  <source
+                    srcset="img/guided_tour__dq7eb6kaepqq_small.jpg"
+                    media="(max-width:734px)"
+                  />
+
+                  <!-- 2. 태블릿 (1068px 이하) -->
+                  <source
+                    srcset="img/guided_tour__dq7eb6kaepqq_medium.jpg"
+                    media="(max-width:1068px)"
+                  />
+
+                  <!-- 4. 최종 폴백 -->
+                  <img
+                    src="img/guided_tour__dq7eb6kaepqq_large.jpg"
+                    alt="guide-tour"
+                  />
+                </picture>
+
+                <div class="banner05">
+                  <div class="banner-card">
+                    <h2 class="bannertxt">
+                      iPhone 17 Pro, iPhone Air 및 <br />
+                      iPhone 17 가이드 동영상
+                    </h2>
+                    <span class="banner-btn">동영상 보기</span>
+                  </div>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- container06 -->
+      <div class="container06">
+        <div class="viewport-content">
+          <div class="text06">
+            <h2>
+              iPhone, Apple에서 사면<br />
+              가장 좋은 이유.
+            </h2>
+            <p>
+              <a href="#"
+                >iPhone 쇼핑하기 <i class="fa-solid fa-angle-right"></i
+              ></a>
+            </p>
+          </div>
+        </div>
+        <div class="scroll-gallery-wrapper">
+          <div class="item_container">
+            <div class="conbox">
+              <ul class="card-list">
+                <li class="card-item">
+                  <a href="#" class="card-link" data-modal="modal1">
+                    <div class="card-inner">
+                      <div class="card-text">
+                        <h4>Apple Trade In</h4>
+                        <h3>보상 판매로 새 iPhone을 더욱 부담 없이.</h3>
+                        <p>
+                          iPhone 13 이상의 모델을 보상 판매하고 iPhone 17,
+                          iPhone Air 또는 iPhone 17 Pro 구입에 사용할 수 있는
+                          ₩250,000-₩1,020,000 상당의 크레딧을 받으세요.
+                        </p>
+                      </div>
+                      <div class="card-img">
+                        <picture>
+                          <source
+                            srcset="img/trade_in__ef3j1nhcyz6u_small.jpg"
+                            media="(max-width: 734px)"
+                          />
+                          <source
+                            srcset="img/trade_in__ef3j1nhcyz6u_medium.jpg"
+                            media="(max-width: 1068px)"
+                          />
+                          <img
+                            src="img/trade_in__ef3j1nhcyz6u_large.jpg"
+                            alt="Apple Trade In"
+                          />
+                        </picture>
+                        <span class="plus-btn">
+                          <i class="fa-solid fa-plus"></i>
+                        </span>
+                      </div>
+                    </div>
+                  </a>
+                </li>
+
+                <li class="card-item">
+                  <a href="#" class="card-link" data-modal="modal2">
+                    <div class="card-inner">
+                      <div class="card-text">
+                        <h4>할부 방식</h4>
+                        <h3>무이자 할부.</h3>
+                        <p>
+                          온라인에서도, 매장에서도 가능합니다. 가까운 Apple
+                          Store를 방문해 iPhone 구입 시엔 최대 12개월 무이자
+                          할부도 가능하죠.**
+                        </p>
+                      </div>
+                      <div class="card-img">
+                        <picture>
+                          <source
+                            srcset="img/buy__dceotx8k6b0i_small.jpg"
+                            media="(max-width: 734px)"
+                          />
+                          <source
+                            srcset="img/buy__dceotx8k6b0i_medium.jpg"
+                            media="(max-width: 1068px)"
+                          />
+                          <img
+                            src="img/buy__dceotx8k6b0i_large.jpg"
+                            alt="할부 방식"
+                          />
+                        </picture>
+                        <span class="plus-btn"
+                          ><i class="fa-solid fa-plus"></i
+                        ></span>
+                      </div>
+                    </div>
+                  </a>
+                </li>
+
+                <li class="card-item">
+                  <a href="#" class="card-link" data-modal="modal3">
+                    <div class="card-inner">
+                      <div class="card-text">
+                        <h4>개인 맞춤 설정</h4>
+                        <h3>온라인 세션으로 iPhone 최대한 활용하기.</h3>
+                        <p>
+                          스페셜리스트와의 일대일 상담을 통해 기기를 설정하고
+                          새로운 기능들을 사용하는 방법을 알아보세요.
+                        </p>
+                      </div>
+                      <div class="card-img">
+                        <picture>
+                          <source
+                            srcset="img/setup__bubic6jn78aa_small.jpg"
+                            media="(max-width: 734px)"
+                          />
+                          <source
+                            srcset="img/setup__bubic6jn78aa_medium.jpg"
+                            media="(max-width: 1068px)"
+                          />
+                          <img
+                            src="img/setup__bubic6jn78aa_large.jpg"
+                            alt="개인 맞춤 설정"
+                          />
+                        </picture>
+
+                        <span class="plus-btn"
+                          ><i class="fa-solid fa-plus"></i
+                        ></span>
+                      </div>
+                    </div>
+                  </a>
+                </li>
+
+                <li class="card-item">
+                  <a href="#" class="card-link" data-modal="modal4">
+                    <div class="card-inner">
+                      <div class="card-text">
+                        <h4>무료 배송 및 픽업</h4>
+                        <h3>무료 배송 및 픽업.</h3>
+                        <p>
+                          무료로 배송받거나 Apple Store에서 픽업할 수 있습니다.
+                        </p>
+                      </div>
+                      <div class="card-img">
+                        <picture>
+                          <source
+                            srcset="img/deliver__eifxj47ws4eq_small.jpg"
+                            media="(max-width: 734px)"
+                          />
+                          <source
+                            srcset="img/deliver__eifxj47ws4eq_medium.jpg"
+                            media="(max-width: 1068px)"
+                          />
+                          <img
+                            src="img/deliver__eifxj47ws4eq_large.jpg"
+                            alt="무료 배송"
+                          />
+                        </picture>
+
+                        <span class="plus-btn"
+                          ><i class="fa-solid fa-plus"></i
+                        ></span>
+                      </div>
+                    </div>
+                  </a>
+                </li>
+
+                <li class="card-item">
+                  <a href="#" class="card-link" data-modal="modal5">
+                    <div class="card-inner">
+                      <div class="card-text">
+                        <h4>스페셜리스트와 함께 하는 일대일 쇼핑</h4>
+                        <h3>스페셜리스트와 함께 하는 일대일 쇼핑</h3>
+                        <p>
+                          세션에서 안내되는 내용을 바탕으로 당신에게 꼭 맞는
+                          iPhone을 선택해 보세요.
+                        </p>
+                      </div>
+                      <div class="card-img">
+                        <picture>
+                          <source
+                            srcset="img/specialist__gb6sij2e6paq_small.jpg"
+                            media="(max-width: 734px)"
+                          />
+                          <source
+                            srcset="img/specialist__gb6sij2e6paq_medium.jpg"
+                            media="(max-width: 1068px)"
+                          />
+                          <img
+                            src="img/specialist__gb6sij2e6paq_large.jpg"
+                            alt="스페셜리스"
+                          />
+                        </picture>
+
+                        <span class="plus-btn"
+                          ><i class="fa-solid fa-plus"></i
+                        ></span>
+                      </div>
+                    </div>
+                  </a>
+                </li>
+
+                <li class="card-item">
+                  <a href="#" class="card-link" data-modal="modal6">
+                    <div class="card-inner">
+                      <div class="card-text">
+                        <h4>Apple Store 앱</h4>
+                        <h3>당신을 위해 맞춤 설계된 쇼핑 경험.</h3>
+                        <p>
+                          Apple Store 앱에서 자신에게 더욱 꼭 맞는 방법으로
+                          쇼핑을 즐기세요.
+                        </p>
+                      </div>
+                      <div class="card-img">
+                        <picture>
+                          <source
+                            srcset="img/app__cw15uahrix6q_small.jpg"
+                            media="(max-width: 734px)"
+                          />
+                          <source
+                            srcset="img/app__cw15uahrix6q_medium.jpg"
+                            media="(max-width: 1068px)"
+                          />
+                          <img src="img/app__cw15uahrix6q_large.jpg" alt="앱" />
+                        </picture>
+
+                        <span class="plus-btn"
+                          ><i class="fa-solid fa-plus"></i
+                        ></span>
+                      </div>
+                    </div>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="scroll-controls">
+            <ul class="scroll-btn-wrapper">
+              <li>
+                <button class="scroll-btn prev" aria-label="이전">
+                  <i class="fa-solid fa-chevron-left"></i>
+                </button>
+              </li>
+              <li>
+                <button class="scroll-btn next" aria-label="다음">
+                  <i class="fa-solid fa-chevron-right"></i>
+                </button>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- container07 -->
+      <div class="container07">
+        <div class="viewport-content">
+          <div class="text07">
+            <h2>알면 알수록, iPhone.</h2>
+          </div>
+        </div>
+        <div class="scroll-gallery-wrapper">
+          <div class="item_container">
+            <div class="conbox">
+              <ul class="card-list">
+                <li class="card-item">
+                  <a href="#" class="card-link" data-modal="modal7">
+                    <div class="card-inner">
+                      <div class="card-text">
+                        <p>혁신</p>
+                        <h4>
+                          아름답게, 견고하게,<br />
+                          설계부터 다르게.
+                        </h4>
+                      </div>
+                      <div class="card-img">
+                        <picture>
+                          <source
+                            srcset="img/innovation__ce13717o3vhy_small.jpg"
+                            media="(max-width:734px)"
+                          />
+                          <source
+                            srcset="img/innovation__ce13717o3vhy_medium.jpg"
+                            media="(max-width:1068px)"
+                          />
+                          <img
+                            src="img/innovation__ce13717o3vhy_large.jpg"
+                            alt="innovation"
+                          />
+                        </picture>
+                        <span class="plus-btn">
+                          <i class="fa-solid fa-plus"></i>
+                        </span>
+                      </div>
+                    </div>
+                  </a>
+                </li>
+
+                <li class="card-item">
+                  <a href="#" class="card-link" data-modal="modal8">
+                    <div class="card-inner">
+                      <div class="card-text">
+                        <p>첨단 카메라</p>
+                        <h4>
+                          인생 사진과<br />
+                          인생 비디오를 마음껏.
+                        </h4>
+                      </div>
+                      <div class="card-img">
+                        <picture>
+                          <source
+                            srcset="img/camera__f389jji00bee_small.jpg"
+                            media="(max-width:734px)"
+                          />
+                          <source
+                            srcset="img/camera__f389jji00bee_medium.jpg"
+                            media="(max-width:1068px)"
+                          />
+                          <img
+                            src="img/camera__f389jji00bee_large.jpg"
+                            alt="camera"
+                          />
+                        </picture>
+                        <span class="plus-btn"
+                          ><i class="fa-solid fa-plus"></i
+                        ></span>
+                      </div>
+                    </div>
+                  </a>
+                </li>
+
+                <li class="card-item">
+                  <a href="#" class="card-link" data-modal="modal9">
+                    <div class="card-inner">
+                      <div class="card-text">
+                        <p>칩 그리고 배터리 사용 시간</p>
+                        <h4>빠른 것이 오래간다.</h4>
+                      </div>
+                      <div class="card-img">
+                        <picture>
+                          <source
+                            srcset="img/chip__6hy1uruuluaa_small.jpg"
+                            media="(max-width:734px)"
+                          />
+                          <source
+                            srcset="img/chip__6hy1uruuluaa_medium.jpg"
+                            media="(max-width:1068px)"
+                          />
+                          <img
+                            src="img/chip__6hy1uruuluaa_large.jpg"
+                            alt="chip"
+                          />
+                        </picture>
+                        <span class="plus-btn"
+                          ><i class="fa-solid fa-plus"></i
+                        ></span>
+                      </div>
+                    </div>
+                  </a>
+                </li>
+
+                <li class="card-item">
+                  <a href="#" class="card-link" data-modal="modal10">
+                    <div class="card-inner">
+                      <div class="card-text">
+                        <p>iOS 및 Apple Intelligence</p>
+                        <h4>
+                          변화는 대대적.<br />
+                          경험은 더욱 환상적.
+                        </h4>
+                      </div>
+                      <div class="card-img">
+                        <picture>
+                          <source
+                            srcset="img/ios__02vczxaa3siu_small.jpg"
+                            media="(max-width:734px)"
+                          />
+                          <source
+                            srcset="img/ios__02vczxaa3siu_medium.jpg"
+                            media="(max-width:1068px)"
+                          />
+                          <img
+                            src="img/ios__02vczxaa3siu_large.jpg"
+                            alt="ios"
+                          />
+                        </picture>
+                        <span class="plus-btn"
+                          ><i class="fa-solid fa-plus"></i
+                        ></span>
+                      </div>
+                    </div>
+                  </a>
+                </li>
+
+                <li class="card-item">
+                  <a href="#" class="card-link" data-modal="modal11">
+                    <div class="card-inner">
+                      <div class="card-text">
+                        <p>환경</p>
+                        <h4>지구를 염두에 둔 설계.</h4>
+                      </div>
+                      <div class="card-img">
+                        <picture>
+                          <source
+                            srcset="img/environment__ct6r1r1bigsy_small.jpg"
+                            media="(max-width:734px)"
+                          />
+                          <source
+                            srcset="img/environment__ct6r1r1bigsy_medium.jpg"
+                            media="(max-width:1068px)"
+                          />
+                          <img
+                            src="img/environment__ct6r1r1bigsy_large.jpg"
+                            alt="environment"
+                          />
+                        </picture>
+                        <span class="plus-btn"
+                          ><i class="fa-solid fa-plus"></i
+                        ></span>
+                      </div>
+                    </div>
+                  </a>
+                </li>
+
+                <li class="card-item">
+                  <a href="#" class="card-link" data-modal="modal12">
+                    <div class="card-inner">
+                      <div class="card-text">
+                        <p>개인정보 보호</p>
+                        <h4>
+                          당신의 데이터를<br />
+                          당신이 원하는 곳에서만.
+                        </h4>
+                      </div>
+                      <div class="card-img">
+                        <picture>
+                          <source
+                            srcset="img/privacy__dd7zepyil6gm_small.jpg"
+                            media="(max-width:734px)"
+                          />
+                          <source
+                            srcset="img/privacy__dd7zepyil6gm_medium.jpg"
+                            media="(max-width:1068px)"
+                          />
+                          <img
+                            src="img/privacy__dd7zepyil6gm_large.jpg"
+                            alt="privacy"
+                          />
+                        </picture>
+                        <span class="plus-btn"
+                          ><i class="fa-solid fa-plus"></i
+                        ></span>
+                      </div>
+                    </div>
+                  </a>
+                </li>
+
+                <li class="card-item">
+                  <a href="#" class="card-link" data-modal="modal13">
+                    <div class="card-inner">
+                      <div class="card-text">
+                        <p>안심 기능</p>
+                        <h4>
+                          요긴한 기능.<br />
+                          만일을 위한 대비.
+                        </h4>
+                      </div>
+                      <div class="card-img">
+                        <picture>
+                          <source
+                            srcset="img/safety__faiti3j3g0mm_small.jpg"
+                            media="(max-width:734px)"
+                          />
+                          <source
+                            srcset="img/safety__faiti3j3g0mm_medium.jpg"
+                            media="(max-width:1068px)"
+                          />
+                          <img
+                            src="img/safety__faiti3j3g0mm_large.jpg"
+                            alt="safety"
+                          />
+                        </picture>
+                        <span class="plus-btn"
+                          ><i class="fa-solid fa-plus"></i
+                        ></span>
+                      </div>
+                    </div>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="scroll-controls">
+            <ul class="scroll-btn-wrapper">
+              <li>
+                <button class="scroll-btn prev" aria-label="이전">
+                  <i class="fa-solid fa-chevron-left"></i>
+                </button>
+              </li>
+              <li>
+                <button class="scroll-btn next" aria-label="다음">
+                  <i class="fa-solid fa-chevron-right"></i>
+                </button>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- container08 -->
+      <div class="container08">
+        <div class="viewport-content">
+          <div class="text08">
+            <h2>iPhone 필수품.</h2>
+            <p>
+              <a href="#"
+                >iPhone 액세서리 모두 보기<i class="fa-solid fa-angle-right"></i
+              ></a>
+            </p>
+          </div>
+        </div>
+
+        <div class="scroll-gallery-wrapper">
+          <div class="item_container">
+            <div class="conbox">
+              <ul>
+                <li>
+                  <a href="#">
+                    <div class="con08txtimg">
+                      <div class="con08txt">
+                        <div class="banner-header">
+                          <h4>iPhone 액세서리</h4>
+                        </div>
+
+                        <div class="banner-copy">
+                          <p>
+                            컬러풀한 케이스, 완전히 새로운 길이 조절식
+                            크로스바디 스트랩 등 새롭고 다채로운 액세서리로
+                            당신의 iPhone을 보호하고 개성을 뽐내보세요.
+                          </p>
+                        </div>
+                        <div class="banner-icon">
+                          <span
+                            >iPhone 액세서리 쇼핑하기<i
+                              class="fa-solid fa-angle-right"
+                            ></i
+                          ></span>
+                        </div>
+                      </div>
+                      <div class="con08img">
+                        <picture>
+                          <source
+                            srcset="img/accessories__ek0uv892lg6e_small.jpg"
+                            media="(max-width:734px)"
+                          />
+                          <source
+                            srcset="img/accessories__ek0uv892lg6e_medium.jpg"
+                            media="(max-width:1068px)"
+                          />
+                          <img
+                            src="img/accessories__ek0uv892lg6e_large.jpg"
+                            alt="accessories"
+                          />
+                        </picture>
+                      </div></div
+                  ></a>
+                </li>
+
+                <li>
+                  <a href="#">
+                    <div class="con08txtimg">
+                      <div class="con08txt">
+                        <div class="banner-header"><h4>AirTag</h4></div>
+                        <div class="banner-copy">
+                          <p>
+                            하나는 열쇠에, 또 하나는 백팩에. 어디 두었는지
+                            기억이 나지 않을 떈, 간편하게 '나의 찾기' 앱을
+                            활용해 보세요.
+                          </p>
+                        </div>
+                        <div class="banner-icon">
+                          <span
+                            >구입하기<i class="fa-solid fa-angle-right"></i
+                          ></span>
+                        </div>
+                      </div>
+
+                      <div class="con08img">
+                        <picture>
+                          <source
+                            srcset="img/airtag__es9mk1eqbm2q_small.jpg"
+                            media="(max-width:734px)"
+                          />
+                          <source
+                            srcset="img/airtag__es9mk1eqbm2q_medium.jpg"
+                            media="(max-width:1068px)"
+                          />
+                          <img
+                            src="img/airtag__es9mk1eqbm2q_large.jpg"
+                            alt="airtag"
+                          />
+                        </picture>
+                      </div></div
+                  ></a>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="scroll-controls">
+            <ul class="scroll-btn-wrapper">
+              <li>
+                <button class="scroll-btn prev" aria-label="이전">
+                  <i class="fa-solid fa-chevron-left"></i>
+                </button>
+              </li>
+              <li>
+                <button class="scroll-btn next" aria-label="다음">
+                  <i class="fa-solid fa-chevron-right"></i>
+                </button>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- container09 -->
+
+      <div class="container09">
+        <div class="accordion-container">
+          <div class="viewport-content">
+            <div class="text09">
+              <h2>절친목록.</h2>
+            </div>
+
+            <div class="con09-frame">
+              <div class="accordion-left">
+                <div class="accordion-item active" data-image="image1">
+                  <div class="accordion-header">
+                    <h2 class="accordion-title">iPhone과 Mac</h2>
+                    <i class="fa-solid fa-chevron-up accordion-icon"></i>
+                  </div>
+
+                  <div class="accordion-content">
+                    <div class="accordion-inner">
+                      <div class="copy-container">
+                        <p class="accordion-text">
+                          'iPhone 미러링' 기능을 사용하면 Mac에서 iPhone 화면을
+                          확인하며 제어할 수 있습니다. iPhone을 따로 집어 들
+                          필요가 없죠. '연속성' 기능 덕분에 Mac에서 바로 걸려온
+                          전화를 받거나 메시지에 답장을 보낼 수도 있고,
+                          iPhone에서 이미지, 동영상, 텍스트를 복사한 다음,
+                          Mac에서 사용하고 있는 다른 앱에 붙여넣을 수도
+                          있습니다. 또, iCloud를 활용하면 두 기기 중 어디에서든
+                          자유롭게 파일에 액세스할 수 있죠.
+                        </p>
+                      </div>
+                      <!-- 이미지 영역 추가 (모바일에서만 보임) -->
+                      <div class="accordion-image-mobile">
+                        <picture>
+                          <source
+                            srcset="
+                              img/mac__gmrv6vyz8x6q_small.jpg,
+                              img/mac__gmrv6vyz8x6q_small_2x.jpg 2x
+                            "
+                            media="(max-width:734px)"
+                          />
+                          <source
+                            srcset="
+                              img/mac__gmrv6vyz8x6q_medium.jpg,
+                              img/mac__gmrv6vyz8x6q_medium_2x.jpg 2x
+                            "
+                            media="(max-width:1068px)"
+                          />
+                          <img
+                            src="img/mac__gmrv6vyz8x6q_large.jpg"
+                            alt="iPhone과 Mac"
+                          />
+                        </picture>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="accordion-item" data-image="image2">
+                  <div class="accordion-header">
+                    <h2 class="accordion-title">iPhone과 Apple Watch</h2>
+                    <i class="fa-solid fa-chevron-down accordion-icon"></i>
+                  </div>
+
+                  <div class="accordion-content">
+                    <div class="accordion-inner">
+                      <div class="copy-container">
+                        <p class="accordion-text">
+                          iPhone이 어딨는지 모르겠다고요? 최신 Apple Watch
+                          모델을 활용하면 iPhone이 어느 방향에 있는지, 얼마나
+                          떨어져 있는지를 대략적으로 확인할 수 있습니다.13
+                          iPhone으로 단체 사진을 촬영할 때도 사람들과 함께 서서
+                          Apple Watch를 뷰파인더로 사용할 수도 있죠. 또, Apple
+                          Watch에서 전화를 받았는데 iPhone에서 통화를 이어가고
+                          싶다면 탭만 하세요. iPhone으로 바로 대화를 이어갈 수
+                          있습니다.
+                        </p>
+                      </div>
+                      <!--  Watch 이미지 (모바일용) -->
+                      <div class="accordion-image-mobile">
+                        <picture>
+                          <source
+                            srcset="
+                              img/watch__fxtwpvwdf3mi_small.jpg,
+                              img/watch__fxtwpvwdf3mi_small_2x.jpg 2x
+                            "
+                            media="(max-width:734px)"
+                          />
+                          <source
+                            srcset="
+                              img/watch__fxtwpvwdf3mi_medium.jpg,
+                              img/watch__fxtwpvwdf3mi_medium_2x.jpg 2x
+                            "
+                            media="(max-width:1068px)"
+                          />
+                          <img
+                            src="img/watch__fxtwpvwdf3mi_large.jpg"
+                            alt="iPhone과 Apple Watch"
+                          />
+                        </picture>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="accordion-item" data-image="image3">
+                  <div class="accordion-header">
+                    <h2 class="accordion-title">iPhone과 AirPods</h2>
+                    <i class="fa-solid fa-chevron-down accordion-icon"></i>
+                  </div>
+
+                  <div class="accordion-content">
+                    <div class="accordion-inner">
+                      <div class="copy-container">
+                        <p class="accordion-text">
+                          탭 한 번이면 iPhone에서 AirPods을 설정할 수 있습니다.
+                          그리고 '적응형 오디오'를 통해 최적의 청취 경험을
+                          만끽할 수 있습니다. 온종일 마주하는 다양한 환경과 대화
+                          상황에 따라 자동으로 소음 수준을 제어해 주기 때문이죠.
+                        </p>
+                      </div>
+                      <!-- 👇 AirPods 이미지 (모바일용) -->
+                      <div class="accordion-image-mobile">
+                        <picture>
+                          <source
+                            srcset="
+                              img/airpods__ehyxlx24f5g2_small.jpg,
+                              img/airpods__ehyxlx24f5g2_small_2x.jpg 2x
+                            "
+                            media="(max-width:734px)"
+                          />
+                          <source
+                            srcset="
+                              img/airpods__ehyxlx24f5g2_medium.jpg,
+                              img/airpods__ehyxlx24f5g2_medium_2x.jpg 2x
+                            "
+                            media="(max-width:1068px)"
+                          />
+                          <img
+                            src="img/airpods__ehyxlx24f5g2_large.jpg"
+                            alt="iPhone과 AirPods"
+                          />
+                        </picture>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-right">
+                <!-- Mac -->
+                <picture class="image-container">
+                  <source
+                    srcset="
+                      img/mac__gmrv6vyz8x6q_small.jpg,
+                      img/mac__gmrv6vyz8x6q_small_2x.jpg 2x
+                    "
+                    media="(max-width:734px)"
+                  />
+                  <source
+                    srcset="
+                      img/mac__gmrv6vyz8x6q_medium.jpg,
+                      img/mac__gmrv6vyz8x6q_medium_2x.jpg 2x
+                    "
+                    media="(max-width:1068px)"
+                  />
+                  <source
+                    srcset="
+                      img/mac__gmrv6vyz8x6q_large.jpg,
+                      img/mac__gmrv6vyz8x6q_large_2x.jpg 2x
+                    "
+                    media="(min-width:0px)"
+                  />
+                  <img
+                    class="accordion-image active"
+                    src="img/mac__gmrv6vyz8x6q_large.jpg"
+                    data-for="image1"
+                    alt="iPhone과 Mac"
+                  />
+                </picture>
+
+                <!-- Watch -->
+                <picture class="image-container">
+                  <source
+                    srcset="
+                      img/watch__fxtwpvwdf3mi_small.jpg,
+                      img/watch__fxtwpvwdf3mi_small_2x.jpg 2x
+                    "
+                    media="(max-width:734px)"
+                  />
+                  <source
+                    srcset="
+                      img/watch__fxtwpvwdf3mi_medium.jpg,
+                      img/watch__fxtwpvwdf3mi_medium_2x.jpg 2x
+                    "
+                    media="(max-width:1068px)"
+                  />
+                  <source
+                    srcset="
+                      img/watch__fxtwpvwdf3mi_large.jpg,
+                      img/watch__fxtwpvwdf3mi_large_2x.jpg 2x
+                    "
+                    media="(min-width:0px)"
+                  />
+                  <img
+                    class="accordion-image"
+                    src="img/watch__fxtwpvwdf3mi_large.jpg"
+                    data-for="image2"
+                    alt="iPhone과 Apple Watch"
+                  />
+                </picture>
+
+                <!-- AirPods -->
+                <picture class="image-container">
+                  <source
+                    srcset="
+                      img/airpods__ehyxlx24f5g2_small.jpg,
+                      img/airpods__ehyxlx24f5g2_small_2x.jpg 2x
+                    "
+                    media="(max-width:734px)"
+                  />
+                  <source
+                    srcset="
+                      img/airpods__ehyxlx24f5g2_medium.jpg,
+                      img/airpods__ehyxlx24f5g2_medium_2x.jpg 2x
+                    "
+                    media="(max-width:1068px)"
+                  />
+                  <source
+                    srcset="
+                      img/airpods__ehyxlx24f5g2_large.jpg,
+                      img/airpods__ehyxlx24f5g2_large_2x.jpg 2x
+                    "
+                    media="(min-width:0px)"
+                  />
+                  <img
+                    class="accordion-image"
+                    src="img/airpods__ehyxlx24f5g2_large.jpg"
+                    data-for="image3"
+                    alt="iPhone과 AirPods"
+                  />
+                </picture>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- container10 -->
+      <div class="container10">
+        <div class="viewport-content">
+          <div id="iphone-index" class="index">
+            <h2 class="index-headline">iPhone</h2>
+
+            <nav class="index-groups">
+              <!-- 첫 번째 컬럼 -->
+              <div class="index-group">
+                <h3 class="index-list-title">iPhone 살펴보기</h3>
+                <ul class="index-list">
+                  <li><a href="#">iPhone 모두 살펴보기</a></li>
+                  <li><a href="#">iPhone 17 Pro</a></li>
+                  <li><a href="#">iPhone Air</a></li>
+                  <li><a href="#">iPhone 17</a></li>
+                  <li><a href="#">iPhone 16</a></li>
+                  <li><a href="#">iPhone 16e</a></li>
+                  <li>
+                    <a href="#"><span>iPhone 비교하기</span></a>
+                  </li>
+                  <li>
+                    <a href="#"><span>안드로이드에서 갈아타기</span></a>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- 두 번째 컬럼 -->
+              <div class="index-group">
+                <h3 class="index-list-title">iPhone 쇼핑하기</h3>
+                <ul class="index-list">
+                  <li><a href="#">iPhone 쇼핑하기</a></li>
+                  <li><a href="#">iPhone 액세서리</a></li>
+                  <li><a href="#">Apple Trade In</a></li>
+                  <li><a href="#">할부 방식</a></li>
+                  <li><a href="#">개인 맞춤 설정</a></li>
+                </ul>
+              </div>
+
+              <!-- 세 번째 컬럼 -->
+              <div class="index-group">
+                <h3 class="index-list-title">그 외 iPhone 관련 항목</h3>
+                <ul class="index-list">
+                  <li><a href="#">iPhone 지원</a></li>
+                  <li><a href="#">AppleCare+</a></li>
+                  <li><a href="#">iOS 26</a></li>
+                  <li><a href="#">Apple Intelligence</a></li>
+                  <li><a href="#">Apple이 만든 앱</a></li>
+                  <li><a href="#">iPhone의 개인정보 보호</a></li>
+                  <li><a href="#">Mac으로 탁월하게</a></li>
+                  <li><a href="#">iCloud+</a></li>
+                  <li><a href="#">Apple 지갑, Apple Pay</a></li>
+                  <li><a href="#">Siri</a></li>
+                </ul>
+              </div>
+            </nav>
+          </div>
+        </div>
+      </div>
+
+      <footer>
+        <div class="footer_content">
+          <div class="footer_top">
+            <ul>
+              <li>
+                * ₩1,020,000은 iPhone 16 Pro Max 1TB 모델의 보상 판매 금액으로,
+                보상 판매 서비스는 Apple의 보상 판매 파트너사를 통해 제공됩니다.
+                Apple 및 Apple의 계열사는 고객과 파트너 간 계약의 당사자가
+                아닙니다. 보상 판매 견적액은 예상 금액일 뿐이며, 실제 보상 판매
+                금액이 예상 금액보다 낮을 수도 있습니다. 보상 판매 금액은 보상
+                판매 대상이 되는 제품의 상태, 연도, 모델, 그리고 보상 판매
+                대상이 되는 제품이 최초 판매된 국가/지역에 따라 달라집니다. 일부
+                기기는 보상 판매 대상이 아닙니다. 기기를 보상 판매하기 위해서는
+                민법상 성년이어야 합니다. 보상 판매 금액은 적용 가능한 새 기기
+                구입 시 적용하거나 Apple Store Gift Card로 받을 수 있습니다. 새
+                Apple 기기 구입 시, 현재 소유한 기기의 가치만큼 할인을 받을 수도
+                있습니다. 최종 확정 금액은 보상 판매 대상 기기를 수령한 후, 예상
+                금액 산정 시 제시한 기기의 설명과 일치하는지 비교 검수 후
+                정해집니다. 부가세는 새로 구입한 기기의 총액을 바탕으로
+                부과됩니다. 일부 매장에서는 보상 판매를 제공하지 않으며, 매장 내
+                보상 판매와 온라인 보상 판매 프로그램 간 내용에 차이가 있을 수
+                있습니다. 일부 매장은 추가 요구 사항이 있을 수 있습니다. Apple의
+                보상 판매 파트너는 보상 판매 거래를 거부, 취소하거나 보상 판매
+                수량을 제한할 권리를 보유합니다. 적용 대상 기기의 보상 판매 및
+                재활용에 대한 자세한 내용은 Apple의 보상 판매 파트너사에서
+                확인할 수 있습니다. 규제 및 제한이 적용될 수 있습니다.
+              </li>
+              <li>
+                ** <span>이용 약관</span> 위 할부 서비스는 Apple 리테일 매장에서
+                구입하는 경우에만 이용할 수 있습니다. 할부 서비스는 신용 카드
+                발급사인 신한, KB, 삼성, 현대, 하나에서 제공합니다. 모든 할부
+                구입은 신용 카드 발급사의 승인을 받아야 합니다. 신용 카드
+                발급사에서 할부 구입을 승인해 주지 않는 경우에도 Apple 직원에게
+                승인 거부 사유가 전달되지 않습니다. 할부 구입에 대한 승인 결과는
+                신용 카드 발급사에 문의하십시오. 할부 조건, 수수료, 청구액 등은
+                신용 카드 발급사에 문의하십시오. 청구액은 카드 명세서에
+                표시됩니다. 할부 서비스를 이용하려면 한국 거주자여야 합니다.
+                할부 서비스를 이용하려면 구입 시 현지 발급 신용 카드 또는 현지
+                발급 제휴 카드(Visa, Mastercard, AMEX, China Union Pay)를
+                사용해야 합니다. 해외 신용 카드(한국 외 다른 국가 또는 지역에서
+                발급 받은 신용 카드), 직불/체크 카드 및 현지 발급/제휴 법인
+                카드는 할부 서비스를 이용할 수 없습니다. 할부는 광고 가격 또는
+                정찰 가격을 기준으로 합니다. 위 할부 서비스는 이용 가능한 기간,
+                할부 기간 및 적용 대상 제품을 포함하되 이에 국한되지 않은 조건이
+                어떤 이유로든 언제든지 변경될 수 있습니다. 이 정보는 2025년 06월
+                18일 기준 최신 정보입니다.
+              </li>
+            </ul>
+            <ol>
+              <li>이전 세대 iPhone과 비교한 결과입니다.</li>
+              <li>
+                iPhone 17, iPhone Air, iPhone 17 Pro는 IEC 규격 60529하의 IP68
+                등급 생활 방수(최대 수심 6m, 최대 30분) 및 방진 기능을 갖추고
+                있습니다. 제어된 실험실 조건에서 진행된 테스트 결과입니다. 생활
+                방수 및 방진 효과는 영구적이지 않으며 제품이 자연스럽게 마모됨에
+                따라 그 효과가 약해질 수 있습니다. iPhone이 물에 젖어 있을 때
+                충전을 시도하지 마십시오. 청소 및 건조 방법은 사용 설명서를
+                참고하십시오. 액체에 의한 손상은 보증 대상이 아닙니다.
+              </li>
+              <li>
+                Apple Intelligence는 베타로 사용할 수 있습니다. 일부 기능은
+                한국어로 제공되지 않습니다. 기능 및 언어 지원 여부 그리고 시스템
+                요구 사양은 <a href="#">support.apple.com/ko-kr/121115</a>를
+                참고하십시오.
+              </li>
+              <li>
+                '메시지'의 '실시간 번역' 기능은 한국어, 중국어(간체),
+                중국어(번체), 네덜란드어, 영어(영국, 미국), 프랑스어(프랑스),
+                독일어, 이탈리아어, 일본어, 포르투갈어(브라질),
+                스페인어(스페인)⁠, 튀르키예어, 베트남어로 지원되며, 호환되는
+                iPhone, iPad 또는 Mac에서 Apple Intelligence가 활성화되었을 때
+                사용할 수 있고, Apple Watch Series 9 이후 모델, Apple Watch
+                Ultra 2 이후 모델, Apple Watch SE 3에서 Apple Intelligence가
+                활성화된 iPhone과 페어링했을 때 사용할 수 있습니다.
+              </li>
+              <li>
+                '비주얼 인텔리전스'는 Apple Intelligence가 활성화된 iPhone에서
+                사용할 수 있습니다. 일부 기능을 이용할 수 없는 언어나 지역도
+                있습니다. 자세한 내용은
+                <a href="#">support.apple.com/121115#visual-intelligence</a>
+                를 참고하십시오.
+              </li>
+              <li>
+                '클린업' 기능은 베타로 사용할 수 있습니다. 호환 기기 및 시스템
+                요구 사항은
+                <a href="#"> support.apple.com/ko-kr/121429</a>를 참고하십시오.
+              </li>
+              <li>
+                '액션 모드'는 iPhone SE 및 iPhone 16e를 제외한 iPhone 14 이후
+                모델에서 사용할 수 있습니다. '오디오 믹스' 기능은 iPhone 16 이후
+                모델에서 사용할 수 있습니다. '카메라 컨트롤'은 iPhone 16e를
+                제외한 iPhone 16 이후 모델에서 사용할 수 있습니다. Center Stage
+                전면 카메라는 최신 세대 모델에서 사용할 수 있습니다.
+              </li>
+              <li>
+                질량 균형 할당(mass balance allocation) 방식에 의한 결과입니다.
+              </li>
+              <li>'긴급 구조 요청' 기능은 셀룰러 연결을 사용합니다.</li>
+              <li>
+                테스트는 2025년 7월 Apple에서 시제품 iPhone 17, iPhone Air,
+                iPhone 17 Pro, iPhone 17 Pro Max 및 소프트웨어를 대상으로 LTE 및
+                5G 셀룰러 네트워크에 가입된 상태로 진행했습니다. 추가 iPhone Air
+                테스트는 시제품 iPhone Air MagSafe 배터리 및 소프트웨어와 함께
+                진행했습니다. 동영상 재생의 경우 iTunes Store에서 구입한 2시간
+                23분 분량의 HDR 영화를 반복하여 재생하였습니다. 스트리밍 동영상
+                재생의 경우 iTunes Store에서 구입한 3시간 1분 분량의 HDR 영화를
+                반복하여 재생하였습니다. 모든 설정은 기본 설정을 사용하였으나,
+                Bluetooth가 헤드폰과 페어링되어 있었고 Wi‑Fi가 네트워크에 연결된
+                상태였으며 Wi‑Fi의 '네트워크 연결 요청', '자동 밝기' 및 True
+                Tone 기능은 켜지 않았습니다.
+              </li>
+              <li>
+                데이터 요금제에 가입해야 합니다. 5G는 일부 국가에서 일부
+                이동통신사를 통해 사용 가능합니다. 속도는 장소 및 이동통신사에
+                따라 다를 수 있습니다. 5G 지원에 대한 자세한 내용은 이동통신사에
+                문의하거나
+                <a href="#">apple.com/kr/iphone/cellular</a> 참고하십시오.
+              </li>
+              <li>액세서리는 별도로 판매됩니다.</li>
+              <li>
+                2세대 초광대역 칩을 탑재한 iPhone 및 Apple Watch가 필요합니다.
+                초광대역 기술의 사용 가능 여부는 국가에 따라 다릅니다.
+              </li>
+            </ol>
+            <ul>
+              <li>
+                Apple Pay를 사용하려면 가맹 카드 발급처의 Apple Pay 지원 카드가
+                필요합니다. 갖고 계신 카드의 Apple Pay 지원 여부는 해당 카드
+                발급처에 문의하십시오.
+                <br />
+                <br />
+                일부 국가에서는 Apple Pay를 사용할 수 없습니다.
+                <a href="#"> Apple Pay 지원 국가 및 지역 보기.</a>
+              </li>
+              <li>
+                기능은 변경될 수 있습니다. 일부 기능, 애플리케이션 및 서비스를
+                이용할 수 없는 국가나 언어도 있으며, 특정 하드웨어 및
+                소프트웨어가 필요할 수 있습니다. 자세한 정보는
+                <a href="#">기능 지원 여부</a> 페이지를 참고하십시오.
+              </li>
+              <li>
+                명일방주: 엔드필드는 iOS용으로 출시될 예정이며, 출시일은 변경될
+                수 있습니다. 최신 출시 정보는 개발사 웹사이트를 참고하십시오.
+              </li>
+            </ul>
+          </div>
+
+          <nav class="breadcrumb">
+            <a href="/">
+              <i class="fa-brands fa-apple"></i>
+            </a>
+            <i class="fa-solid fa-chevron-right"></i>
+            <span>iPhone</span>
+          </nav>
+
+          <nav class="directory_contents">
+            <div class="directory_column">
+              <div class="directory top">
+                <!-- 데스크탑용 제목 -->
+                <h3 class="directory-title-text">쇼핑 및 알아보기</h3>
+
+                <!-- 모바일용 버튼 -->
+                <button
+                  class="directory-title-button"
+                  aria-expanded="false"
+                  aria-controls="directory-list-1"
+                >
+                  <span>쇼핑 및 알아보기</span>
+                  <i class="fa-solid fa-chevron-down"></i>
+                </button>
+
+                <ul id="directory-list-1" class="directory-list">
+                  <li>
+                    <a href="#">스토어</a>
+                  </li>
+                  <li>
+                    <a href="#">Mac</a>
+                  </li>
+                  <li>
+                    <a href="#">iPad</a>
+                  </li>
+                  <li>
+                    <a href="#">iPhone</a>
+                  </li>
+                  <li>
+                    <a href="#">Watch</a>
+                  </li>
+                  <li>
+                    <a href="#">Vision</a>
+                  </li>
+                  <li>
+                    <a href="#">AirPods</a>
+                  </li>
+                  <li>
+                    <a href="#">TV 및 홈</a>
+                  </li>
+                  <li>
+                    <a href="#">AirTag</a>
+                  </li>
+                  <li>
+                    <a href="#">액세서리</a>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="directory bottom">
+                <h3 class="directory-title-text">Apple 지갑</h3>
+
+                <button
+                  class="directory-title-button"
+                  aria-expanded="false"
+                  aria-controls="directory-list-2"
+                >
+                  <span>Apple 지갑</span>
+                  <i class="fa-solid fa-chevron-down"></i>
+                </button>
+
+                <ul id="directory-list-2" class="directory-list">
+                  <li>
+                    <a href="#">지갑</a>
+                  </li>
+                  <li>
+                    <a href="#">Apple Pay</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- 두 번째 컬럼 -->
+            <div class="directory_column">
+              <div class="directory top">
+                <h3 class="directory-title-text">계정</h3>
+                <button
+                  class="directory-title-button"
+                  aria-expanded="false"
+                  aria-controls="directory-list-3"
+                >
+                  <span>계정</span>
+                  <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <ul id="directory-list-3" class="directory-list">
+                  <li>
+                    <a href="#">Apple 계정 관리</a>
+                  </li>
+                  <li>
+                    <a href="#">Apple Store 계정</a>
+                  </li>
+                  <li>
+                    <a href="#">iCloud.com</a>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="directory bottom">
+                <h3 class="directory-title-text">엔터테인먼트</h3>
+                <button
+                  class="directory-title-button"
+                  aria-expanded="false"
+                  aria-controls="directory-list-4"
+                >
+                  <span>엔터테인먼트</span>
+                  <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <ul id="directory-list-4" class="directory-list">
+                  <li>
+                    <a href="#">Apple One</a>
+                  </li>
+                  <li>
+                    <a href="#">Apple TV</a>
+                  </li>
+                  <li>
+                    <a href="#">Apple Music</a>
+                  </li>
+                  <li>
+                    <a href="#">Apple Arcade</a>
+                  </li>
+                  <li>
+                    <a href="#">Apple 팟캐스트</a>
+                  </li>
+                  <li>
+                    <a href="#">Apple Books</a>
+                  </li>
+                  <li>
+                    <a href="#">App Store</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- 세 번째 컬럼 -->
+            <div class="directory_column">
+              <div class="directory">
+                <h3 class="directory-title-text">Apple Store</h3>
+                <button
+                  class="directory-title-button"
+                  aria-expanded="false"
+                  aria-controls="directory-list-5"
+                >
+                  <span>Apple Store</span>
+                  <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <ul id="directory-list-5" class="directory-list">
+                  <li>
+                    <a href="#">매장 찾기</a>
+                  </li>
+                  <li>
+                    <a href="#">Genius Bar</a>
+                  </li>
+                  <li>
+                    <a href="#">Today at Apple</a>
+                  </li>
+                  <li>
+                    <a href="#">그룹 예약</a>
+                  </li>
+                  <li>
+                    <a href="#">Apple 캠프</a>
+                  </li>
+                  <li>
+                    <a href="#">Apple Store 앱</a>
+                  </li>
+                  <li>
+                    <a href="#">인증 리퍼비쉬 제품</a>
+                  </li>
+                  <li>
+                    <a href="#">Apple Trade In</a>
+                  </li>
+                  <li>
+                    <a href="#">할부 방식</a>
+                  </li>
+                  <li>
+                    <a href="#">주문 상태</a>
+                  </li>
+                  <li>
+                    <a href="#">쇼핑 도움말</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- 네 번째 컬럼 -->
+            <div class="directory_column">
+              <div class="directory top">
+                <h3 class="directory-title-text">비즈니스</h3>
+                <button
+                  class="directory-title-button"
+                  aria-expanded="false"
+                  aria-controls="directory-list-6"
+                >
+                  <span>비즈니스</span>
+                  <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <ul id="directory-list-6" class="directory-list">
+                  <li>
+                    <a href="#">Apple과 비즈니스</a>
+                  </li>
+                  <li>
+                    <a href="#">비즈니스를 위한 제품 쇼핑하기</a>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="directory bottom">
+                <h3 class="directory-title-text">교육</h3>
+                <button
+                  class="directory-title-button"
+                  aria-expanded="false"
+                  aria-controls="directory-list-7"
+                >
+                  <span>교육</span>
+                  <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <ul id="directory-list-7" class="directory-list">
+                  <li>
+                    <a href="#">Apple과 교육</a>
+                  </li>
+                  <li>
+                    <a href="#">초중고용 제품 쇼핑하기</a>
+                  </li>
+                  <li>
+                    <a href="#">대학 생활을 위한 제품 쇼핑하기</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- 다섯 번째 컬럼 -->
+            <div class="directory_column">
+              <div class="directory top">
+                <h3 class="directory-title-text">Apple의 가치관</h3>
+                <button
+                  class="directory-title-button"
+                  aria-expanded="false"
+                  aria-controls="directory-list-8"
+                >
+                  <span>Apple의 가치관</span>
+                  <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <ul id="directory-list-8" class="directory-list">
+                  <li>
+                    <a href="#">손쉬운 사용</a>
+                  </li>
+                  <li>
+                    <a href="#">교육</a>
+                  </li>
+                  <li>
+                    <a href="#">환경</a>
+                  </li>
+                  <li>
+                    <a href="#">개인정보 보호</a>
+                  </li>
+                  <li>
+                    <a href="#">공급망 혁신</a>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="directory bottom">
+                <h3 class="directory-title-text">Apple 정보</h3>
+                <button
+                  class="directory-title-button"
+                  aria-expanded="false"
+                  aria-controls="directory-list-9"
+                >
+                  <span>Apple 정보</span>
+                  <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <ul id="directory-list-9" class="directory-list">
+                  <li>
+                    <a href="#">Newsroom</a>
+                  </li>
+                  <li>
+                    <a href="#">Apple 리더십</a>
+                  </li>
+                  <li>
+                    <a href="#">채용 안내</a>
+                  </li>
+                  <li>
+                    <a href="#">윤리 및 규정 준수</a>
+                  </li>
+                  <li>
+                    <a href="#">이벤트</a>
+                  </li>
+                  <li>
+                    <a href="#">일자리 창출</a>
+                  </li>
+                  <li>
+                    <a href="#">Apple 연락처</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </nav>
+
+          <div class="footer_ad">
+            <div class="footer_shop">
+              <p>
+                다양한 쇼핑 방법:
+                <a href="#"> Apple Store를 방문</a>하거나, 리셀러를 찾아보거나,
+                <a href="#">080-330-8877</a>번으로 전화하세요.
+              </p>
+            </div>
+
+            <div class="footer_locale">
+              <a href="#">대한민국</a>
+            </div>
+
+            <div class="footer_legal">
+              <div class="footer_copy">
+                Copyright © 2025 Apple Inc. 모든 권리 보유.
+              </div>
+
+              <ul>
+                <li>
+                  <a href="#">개인정보 처리방침</a>
+                </li>
+                <li>
+                  <a href="#">웹 사이트 이용 약관</a>
+                </li>
+                <li>
+                  <a href="#">판매 및 환불</a>
+                </li>
+                <li>
+                  <a href="#">법적 고지</a>
+                </li>
+                <li>
+                  <a href="#">사이트 맵</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </footer>
+
+      <!-- Type1 모달들 (modal1~6) -->
+      <div class="modal type1" id="modal1">
+        <div class="modal-overlay"></div>
+        <div class="modal-frame">
+          <div class="modal-close-wrapper">
+            <button class="modal-close">
+              <i class="fa-solid fa-plus"></i>
+            </button>
+          </div>
+          <div class="modal-card">
+            <div class="content-wrapper">
+              <div class="modal-header">
+                <h4>Apple Trade In</h4>
+                <h1>보상 판매로 새 기기를<br />더 저렴하게.</h1>
+              </div>
+              <div class="modal-body">
+                <p class="modaltxt">
+                  새 기기를 선택할 때 보상 판매를 추가하세요. 기기를 수령하여
+                  검수가 끝나면 보상 판매액을 계좌 이체로 보내 드립니다. 약관이
+                  적용됩니다.
+                </p>
+                <p class="linktxt">
+                  <a href="#"
+                    >더 알아보기<i class="fa-solid fa-angle-right"></i
+                  ></a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal type1" id="modal2">
+        <div class="modal-overlay"></div>
+        <div class="modal-frame">
+          <div class="modal-close-wrapper">
+            <button class="modal-close">
+              <i class="fa-solid fa-plus"></i>
+            </button>
+          </div>
+          <div class="modal-card">
+            <div class="content-wrapper">
+              <div class="modal-header">
+                <h4>할부 방식</h4>
+                <h1>자신에게 알맞은 결제 옵션.</h1>
+              </div>
+              <div class="modal-body">
+                <p class="modaltxt">
+                  Apple Store 온라인 또는 Apple Store 매장에서 맘에 드는 Apple
+                  제품을 무이자 할부로 구입하세요. 가까운 Apple Store를 방문해
+                  iPhone 구입 시엔 최대 12개월 무이자 할부도 가능하죠.
+                </p>
+                <p class="linktxt">
+                  <a href="#"
+                    >더 알아보기<i class="fa-solid fa-angle-right"></i
+                  ></a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal type1" id="modal3">
+        <div class="modal-overlay"></div>
+        <div class="modal-frame">
+          <div class="modal-close-wrapper">
+            <button class="modal-close">
+              <i class="fa-solid fa-plus"></i>
+            </button>
+          </div>
+          <div class="modal-card">
+            <div class="content-wrapper">
+              <div class="modal-header">
+                <h4>개인 맞춤 설정</h4>
+                <h1>온라인, 일대일 세션에 참여하기.</h1>
+              </div>
+              <div class="modal-body">
+                <p class="modaltxt">
+                  Apple에서 직접 새 iPhone을 구입하면 개인 맞춤 설정 세션을
+                  이용할 수 있습니다. 이 온라인 세션에서는 스페셜리스트가 기기
+                  설정과 데이터 전송 방법을 단계별로 자세히 안내해 주거나
+                  iPhone을 속속들이 활용할 수 있도록 각종 기능을 집중적으로
+                  가르쳐 줍니다. 무엇보다 좋은 건 언제든 편한 시간에 어디에서든
+                  이용할 수 있다는 점이죠.
+                </p>
+                <p class="linktxt">
+                  <a href="#"
+                    >더 알아보기<i class="fa-solid fa-angle-right"></i
+                  ></a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal type1" id="modal4">
+        <div class="modal-overlay"></div>
+        <div class="modal-frame">
+          <div class="modal-close-wrapper">
+            <button class="modal-close">
+              <i class="fa-solid fa-plus"></i>
+            </button>
+          </div>
+          <div class="modal-card">
+            <div class="content-wrapper">
+              <div class="modal-header">
+                <h4>무료 배송 및 픽업</h4>
+                <h1>무료 배송 및 픽업 옵션.</h1>
+              </div>
+              <div class="modal-body">
+                <p class="modaltxt">
+                  <span class="subtxt">배송은 언제나 안전하고 무료.</span>
+                  배송은 언제나 무료입니다. 하지만 더 빠른 배송을 원하신다면
+                  재고가 있는 제품을 오후 3시까지 주문하고 무료 익일 배송
+                  서비스를 이용하세요.
+                </p>
+                <p class="modaltxt">
+                  <span class="subtxt">빠르고 편리한 픽업.</span>
+                  온라인으로 주문하고 Apple Store에서 픽업하세요. 가까운 매장의
+                  빠른 픽업 가능 여부는 매장 정보를 통해 확인해 주세요.
+                </p>
+                <p class="linktxt">
+                  <a href="#"
+                    >더 알아보기<i class="fa-solid fa-angle-right"></i
+                  ></a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal type1" id="modal5">
+        <div class="modal-overlay"></div>
+        <div class="modal-frame">
+          <div class="modal-close-wrapper">
+            <button class="modal-close">
+              <i class="fa-solid fa-plus"></i>
+            </button>
+          </div>
+          <div class="modal-card">
+            <div class="content-wrapper">
+              <div class="modal-header">
+                <h4>스페셜리스트와 함께 하는 일대일 쇼핑</h4>
+                <h1>도움을 받아 알맞은 제품을 찾으세요.</h1>
+              </div>
+              <div class="modal-body">
+                <p class="modaltxt">
+                  스페셜리스트와 함께 하는 일대일 온라인 쇼핑.
+                </p>
+                <p class="linktxt">
+                  <a href="#"
+                    >스페셜리스트와 함께 하는 온라인 쇼핑<i
+                      class="fa-solid fa-angle-right"
+                    ></i
+                  ></a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal type1" id="modal6">
+        <div class="modal-overlay"></div>
+        <div class="modal-frame">
+          <div class="modal-close-wrapper">
+            <button class="modal-close">
+              <i class="fa-solid fa-plus"></i>
+            </button>
+          </div>
+          <div class="modal-card">
+            <div class="content-wrapper">
+              <div class="modal-header">
+                <h4>Apple Store 앱</h4>
+                <h1>
+                  당신만을 위한 맞춤형 쇼핑을<br />제공하는 Apple Store 앱.
+                </h1>
+              </div>
+              <div class="modal-body">
+                <p class="modaltxt">
+                  개인 맞춤 제품 추천을 받아보고, 모델을 비교해 보고, 관심
+                  제품을 확인하고, 주문을 조회하세요. 오늘부터 신제품, 프로모션,
+                  다양한 결제 옵션, 매장 이벤트 등에 관한 소식을 받아볼 수도
+                  있습니다.
+                  <span class="subtxt02">QR 코드를 스캔해 시작하세요.</span>
+                </p>
+                <div class="modal-image">
+                  <img src="img/boc_qr_code__m7puq68j9qye_large.png" alt="qr" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Type2 모달들 (modal7~12) -->
+      <div class="modal type2" id="modal7">
+        <div class="modal-overlay"></div>
+        <div class="modal-frame">
+          <div class="modal-close-wrapper">
+            <button class="modal-close">
+              <i class="fa-solid fa-plus"></i>
+            </button>
+          </div>
+          <div class="modal-card">
+            <div class="modal-header">
+              <h4>혁신</h4>
+              <h1>아름답게, 견고하게, 설계부터<br />다르게.</h1>
+            </div>
+
+            <div class="modal-body">
+              <div class="content-wrapper">
+                <p class="modaltxt is-inline">
+                  <span class="lead">그야말로 비교 불가.</span>
+                  <span class="desc"
+                    >iPhone은 아이코닉한 디자인과 첨단 소재로 널리 알려져
+                    있습니다. 열간 단조 알루미늄 Unibody로 제작되어 비범한
+                    성능을 발휘하는 iPhone 17 Pro와 역대 가장 얇은 iPhone인
+                    iPhone Air 역시 그 명성을 이어갑니다. 또한 iPhone은
+                    하드웨어와 소프트웨어가 마치 한 몸처럼 작동하도록
+                    설계되었습니다. Dynamic Island, '카메라 컨트롤', '동작
+                    버튼'이 그걸 보여주는 대표적인 예죠.</span
+                  >
+                </p>
+                <div class="modal-image">
+                  <img
+                    src="img/modal_second__d7b8ozpwiigm_large.jpg"
+                    alt="modalimg"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="modal-body">
+              <div class="content-wrapper">
+                <p class="modaltxt is-inline">
+                  <span class="lead">웬만해선 iPhone을 막을 수 없다.</span>
+                  <span class="desc"
+                    >iPhone은 그 어떤 스마트폰 글래스 또는 글래스 세라믹보다
+                    견고한 Ceramic Shield로 보호됩니다. 최신 iPhone 모델은
+                    전면에 3배 더 향상된 긁힘 방지 성능을 갖춘 Ceramic Shield
+                    2가 탑재되어 있고,1 iPhone 17 Pro와 iPhone Air는 뒷면까지
+                    Ceramic Shield를 갖추고 있어 한층 더 강력한 내구성을 뽐내죠.
+                    게다가 조금 젖는 것쯤은 크게 걱정 안 해도 됩니다. 물, 커피,
+                    탄산음료 등 일상 속 액체가 쏟아지거나 튀더라도 iPhone은
+                    끄떡없으니까요.</span
+                  >
+                </p>
+                <div class="modal-image">
+                  <img
+                    src="img/modal_last__bwef9eghw8xe_large.jpg"
+                    alt="modalimg"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="modal-body">
+              <div class="content-wrapper">
+                <p class="modaltxt is-inline">
+                  <span class="lead">간편한 사용성.</span>
+                  <span class="desc"
+                    >Apple은 매끄러운 사용 경험을 선사하기 위해, 하드웨어와
+                    소프트웨어를 함께 설계합니다. 연락처 정보를 공유하고 싶다면?
+                    자신의 iPhone을 상대방의 iPhone 가까이 가져가세요. AirPods을
+                    새로 샀다면? 탭 한 번이면 설정 끝. 게다가 정기적으로 iOS
+                    업데이트까지 제공되어 iPhone을 늘 새것처럼 쓸 수
+                    있답니다.</span
+                  >
+                </p>
+                <div class="modal-image">
+                  <img
+                    src="img/modal_ease__5852shn412qy_large_2x.jpg"
+                    alt="modalimg"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal type2" id="modal8">
+        <div class="modal-overlay"></div>
+        <div class="modal-frame">
+          <div class="modal-close-wrapper">
+            <button class="modal-close">
+              <i class="fa-solid fa-plus"></i>
+            </button>
+          </div>
+          <div class="modal-card">
+            <div class="modal-header">
+              <h4>첨단 카메라</h4>
+              <h1>인생 사진과<br />인생 비디오를 마음껏.</h1>
+            </div>
+
+            <div class="modal-body">
+              <div class="content-wrapper layout-flex">
+                <p class="modaltxt is-inline">
+                  <span class="lead">놀라운 결과물, 이토록 간단하게.</span>
+                  <span class="desc"
+                    >iPhone에 탑재된 첨단 카메라는 탁월한 디테일과 색감으로
+                    감탄을 자아내는 사진을 자동으로 담아냅니다. 최신 iPhone
+                    모델에서는 새로운 Center Stage 전면 카메라 덕분에 셀피 촬영
+                    시 더욱 유연하게 프레임을 잡는 등 다양한 첨단 기능을 맘껏
+                    활용할 수 있죠.</span
+                  >
+                </p>
+                <div class="modal-image">
+                  <img
+                    src="img/modal_stunning__d5whljci7v0i_large.jpg"
+                    alt="modalimg"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="modal-body">
+              <div class="content-wrapper">
+                <p class="modaltxt is-inline">
+                  <span class="lead">당기고, 또 당기고.</span>
+                  <span class="desc"
+                    >강력한 iPhone 카메라 시스템은 초점 거리를 폭넓게 지원하기
+                    때문에 사진 프레임을 매우 유연하게 설정할 수 있습니다.
+                    선명한 클로즈업부터 뒤로 물러서지 않고도 더 많은 장면을
+                    담아낼 수 있는 광활한 광각 사진까지, 다채로운 구도로 촬영이
+                    가능하죠. 게다가 iPhone 17 Pro는 iPhone 사상 가장 긴 줌
+                    범위인 8배 광학 퀄리티 줌을 지원합니다. 그 어느 때보다
+                    피사체에 바짝 다가갈 수 있다는 얘기죠.</span
+                  >
+                </p>
+                <div class="modal-image">
+                  <img
+                    src="img/modal_zoom__dr6qr7qwc18i_large.jpg"
+                    alt="modalimg"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="modal-body">
+              <div class="content-wrapper">
+                <p class="modaltxt is-inline">
+                  <span class="lead">영화스러운 영상을 만드는 법.</span>
+                  <span class="desc"
+                    >최신 Pro 모델에서 초당 60 프레임의 4K Dolby Vision 및 초당
+                    최대 120 프레임으로 프로 수준의 동영상을 촬영해 보세요.
+                    '액션 모드'로 역동적인 장면을 흔들림 없이 촬영하고, '오디오
+                    믹스'로 동영상 속 사람들의 목소리를 또렷하게 키우고, '카메라
+                    컨트롤'로 카메라 도구를 빠르게 실행할 수도 있습니다. 게다가
+                    Center Stage 전면 카메라의 '듀얼 캡처' 기능을 사용해 전후면
+                    카메라로 동시에 녹화할 수도 있답니다.</span
+                  >
+                </p>
+                <div class="modal-image">
+                  <img
+                    src="img/modal_movies__gl7spw4j3xyu_large.jpg"
+                    alt="modalimg"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal type2" id="modal9">
+        <div class="modal-overlay"></div>
+        <div class="modal-frame">
+          <div class="modal-close-wrapper">
+            <button class="modal-close">
+              <i class="fa-solid fa-plus"></i>
+            </button>
+          </div>
+          <div class="modal-card">
+            <div class="modal-header">
+              <h4>칩 그리고 배터리 사용 시간</h4>
+              <h1>빠른 것이 오래간다.</h1>
+            </div>
+
+            <div class="modal-body">
+              <div class="content-wrapper">
+                <p class="modaltxt">
+                  <span class="lead"
+                    >월등히 스마트하고, 월등히 빠른 Apple Silicon.</span
+                  >
+                  <span class="desc"
+                    >A19 및 A19 Pro 칩이 엄청난 효율로 놀라운 배터리 사용 시간을
+                    제공합니다. 유용한 Apple Intelligence 도구들을 지원하고,
+                    첨단 카메라 기능과 AAA 게임도 구동하죠. 또한 GPU에 탑재된
+                    새로운 Neural Accelerators를 통해 AI 워크플로를 더욱 빠르게
+                    처리합니다.</span
+                  >
+                </p>
+                <div class="modal-image">
+                  <img
+                    src="img/modal_supersmart__gdssqz659my6_large.jpg"
+                    alt="modalimg"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="modal-body">
+              <div class="content-wrapper">
+                <p class="modaltxt is-inline">
+                  <span class="lead">완전 오래가는 배터리 사용 시간.</span>
+                  <span class="desc"
+                    >Apple의 하드웨어와 소프트웨어는 서로 효율적으로 연동되도록
+                    설계되었습니다. 덕분에 한 번 충전으로 훨씬 더 많은 일을 해낼
+                    수 있죠. iPhone 17 Pro에서는 최대 31시간, iPhone 17 Pro
+                    Max에서는 최대 37시간 동안 동영상 재생이 가능할
+                    정도랍니다.</span
+                  >
+                </p>
+                <div class="modal-image">
+                  <img
+                    src="img/modal_long_lasting__baxfhotph1gi_large.jpg"
+                    alt="modalimg"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="modal-body">
+              <div class="content-wrapper layout-flex">
+                <div class="modal-image">
+                  <img
+                    src="img/modal_5g__fsqjwzg6rsia_large.jpg"
+                    alt="modalimg"
+                  />
+                </div>
+                <p class="modaltxt">
+                  <span class="lead">5G를 위한 설계.</span>
+                  <span class="desc"
+                    >iPhone에 5G가 더해지는 순간, 모든 것이 쏜살같이
+                    빨라집니다.11 그만큼의 속도가 필요하지 않을 땐 iPhone이
+                    '스마트 데이터 모드'로 전환해 배터리를 절약해 주죠.</span
+                  >
+                </p>
+              </div>
+            </div>
+
+            <div class="modal-body">
+              <div class="content-wrapper">
+                <p class="modaltxt is-inline">
+                  <span class="lead">완충도 완전 빠르게.</span>
+                  <span class="desc"
+                    >MagSafe 충전기를 착 붙여 더 빠르게 무선 충전.12 아니면
+                    USB‑C 전원 어댑터를 쏙. USB‑C 커넥터를 갖춘 iPhone은 Mac과
+                    iPad에 쓰는 케이블로도 충전할 수 있답니다.</span
+                  >
+                </p>
+                <div class="modal-image">
+                  <img
+                    src="img/modal_power__cevo1nv24qz6_large.jpg"
+                    alt="modalimg"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal type2" id="modal10">
+        <div class="modal-overlay"></div>
+        <div class="modal-frame">
+          <div class="modal-close-wrapper">
+            <button class="modal-close">
+              <i class="fa-solid fa-plus"></i>
+            </button>
+          </div>
+          <div class="modal-card">
+            <div class="modal-header">
+              <h4>iOS 및 Apple Intelligence</h4>
+              <h1>변화는 대대적.<br />경험은 더욱 환상적.</h1>
+            </div>
+
+            <div class="modal-body">
+              <div class="content-wrapper">
+                <p class="modaltxt is-inline">
+                  <span class="lead">완전히 새롭고, 경쾌하게.</span>
+                  <span class="desc"
+                    >새로운 Liquid Glass 디자인을 통해 각종 앱과 기기에 걸쳐 더
+                    경쾌하고 일관된 경험을 할 수 있습니다. 덕분에 당신이 하는
+                    모든 것이 물 흐르듯 자연스럽게 느껴지죠. '전화', FaceTime,
+                    '메시지' 앱에서 방해거리를 제거해 주는 스크리닝 도구도
+                    활용할 수 있고, 새로운 배경으로 대화창에 개성을 더할 수도
+                    있습니다.</span
+                  >
+                </p>
+                <div class="modal-image">
+                  <img
+                    src="img/modal_delight__i0qklyn8nii6_large.jpg"
+                    alt="modalimg"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="modal-body">
+              <div class="content-wrapper layout-flex">
+                <div class="modal-image">
+                  <img
+                    src="img/modal_smart__bskqw1ojheb6_large_2x (1).jpg"
+                    alt="modalimg"
+                  />
+                </div>
+                <p class="modaltxt is-inline">
+                  <span class="lead">진정 스마트한 선택.</span>
+                  <span class="desc"
+                    >최신 iPhone 모델은 Apple Intelligence를 위해
+                    설계되었습니다.3 이 개인용 지능 시스템은 당신이 글을 쓰고,
+                    개성을 표출하고, 이것저것 척척 처리하도록 도와줍니다.
+                    '메시지', FaceTime, '전화' 앱에서 '실시간 번역' 같은 유용한
+                    기능도 활용할 수 있죠.4 이 기능은 오직 기기 내에서만
+                    실행되는 모델을 사용하기 때문에 사적인 대화 내용이 안전하게
+                    지켜집니다.</span
+                  >
+                </p>
+              </div>
+            </div>
+
+            <div class="modal-body">
+              <div class="content-wrapper layout-flex2">
+                <p class="modaltxt is-inline">
+                  <span class="lead">비주얼 인텔리전스로 더 많은 것을.</span>
+                  <span class="desc"
+                    >검색하고, 궁금한 걸 물어보고, 캘린더에 추가하고, 어떤
+                    식물이나 동물인지 알아보는 등, 화면에 보이는 것들로 더욱
+                    많은 일을 할 수 있습니다.</span
+                  >
+                </p>
+                <div class="modal-image">
+                  <img
+                    src="img/modal_visual_intelligence__db4wb0gyrxqq_large_2x.jpg"
+                    alt="modalimg"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="modal-body">
+              <div class="content-wrapper layout-flex3">
+                <div class="modal-image">
+                  <img
+                    src="img/modal_clean_up__bfik5r4vj02q_large_2x.jpg"
+                    alt="modalimg"
+                  />
+                </div>
+                <p class="modaltxt is-inline">
+                  <span class="lead">클린업.</span>
+                  <span class="desc"
+                    >'클린업' 도구로 사진 속 거슬리는 요소들을 손쉽게 지우세요.
+                    클린업 기능은 Apple Intelligence를 사용해, 배경에 나온
+                    물체들을 식별하고 탭 한 번으로 깔끔하게 지울 수 있게
+                    해줍니다. 덕분에 원본의 의도는 해치지 않으면서도 한결 맘에
+                    드는 사진을 완성할 수 있죠.</span
+                  >
+                </p>
+              </div>
+            </div>
+
+            <div class="modal-body">
+              <div class="content-wrapper">
+                <p class="modaltxt is-inline">
+                  <span class="lead">모두를 위한 iPhone.</span>
+                  <span class="desc"
+                    >기본으로 내장된 다양한 손쉬운 사용 기능 덕분에 누구든
+                    자신에게 가장 잘 맞는 방식으로 좋아하는 일들을 할 수
+                    있습니다. 기본 내장된 화면 읽기 기능인 VoiceOver로는 화면 속
+                    내용을 말로 들을 수 있죠. 제스처나 연결된 키보드 또는 점자
+                    디스플레이를 사용해 iPhone을 다루는 것도 가능합니다.</span
+                  >
+                </p>
+                <div class="modal-image">
+                  <img
+                    src="img/modal_iphone__dj0juux57swi_large.jpg"
+                    alt="modalimg"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal type2" id="modal11">
+        <div class="modal-overlay"></div>
+        <div class="modal-frame">
+          <div class="modal-close-wrapper">
+            <button class="modal-close">
+              <i class="fa-solid fa-plus"></i>
+            </button>
+          </div>
+          <div class="modal-card">
+            <div class="modal-header">
+              <h4>환경</h4>
+              <h1>지구를 염두에 둔 설계.</h1>
+            </div>
+
+            <div class="modal-body">
+              <div class="content-wrapper">
+                <p class="modaltxt is-inline">
+                  <span class="lead"
+                    >더 많은 재활용 소재? 그건 아주 자연스런 일.</span
+                  >
+                  <span class="desc"
+                    >우리는 iPhone 배터리, 자석, 회로 기판에 핵심적으로 사용되는
+                    재활용 금속의 비율을 두드러지게 늘리고 있습니다. 예를 하나
+                    들어볼까요? 최신 iPhone 모델에 탑재된 배터리 양극재에는
+                    재활용 리튬이 95%나 포함되었습니다.</span
+                  >
+                </p>
+                <div class="modal-image">
+                  <img
+                    src="img/modal_recycle__f4wl04jg1z22_large.jpg"
+                    alt="modalimg"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="modal-body">
+              <div class="content-wrapper layout-flex">
+                <div class="modal-image">
+                  <img
+                    src="img/modal_packaging__br93x19oxfhy_large.jpg"
+                    alt="modalimg"
+                  />
+                </div>
+                <p class="modaltxt is-inline">
+                  <span class="lead">지구를 염두에 둔 포장법.</span>
+                  <span class="desc"
+                    >모든 iPhone 포장은 100% 섬유 기반 종이로 만들어져 쉽게
+                    재활용할 수 있습니다.</span
+                  >
+                </p>
+              </div>
+            </div>
+
+            <div class="modal-body">
+              <div class="content-wrapper">
+                <p class="modaltxt is-inline">
+                  <span class="lead">Apple Trade In.</span>
+                  <span class="desc"
+                    >새 iPhone 구입 시, 쓰던 iPhone 또는 안드로이드 기기를 보상
+                    판매하면 크레딧을 적용받을 수 있습니다. 크레딧 적용 대상이
+                    아닌 기기는 우리가 무료로 재활용해 드리죠.</span
+                  >
+                </p>
+                <div class="modal-image">
+                  <img
+                    src="img/modal_trade_in__6rgqauxdihum_large.jpg"
+                    alt="modalimg"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="modal-body">
+              <div class="content-wrapper">
+                <p class="modaltxt is-inline">
+                  <span class="lead">환경 보존의 혁신.</span>
+                  <span class="desc"
+                    >우리의 분해 로봇인 Daisy와 Dave 그리고 Taz는 금, 코발트,
+                    텅스텐, 희토류 원소와 같은 핵심 소재를 회수해 재활용하고,
+                    재사용될 수 있도록 합니다.</span
+                  >
+                </p>
+                <div class="modal-image">
+                  <img
+                    src="img/modal_innovation__46sbsa80fhem_large.jpg"
+                    alt="modalimg"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="modal-body">
+              <div class="content-wrapper">
+                <p class="modaltxt is-inline">
+                  <span class="lead">탄소 중립을 향해 착착 나아가는 중.</span>
+                  <span class="desc"
+                    >Apple 매장, 사무실 및 데이터 센터는 이미 탄소 중립을
+                    실현했습니다. 우리는 2030년까지 자사의 전체 탄소 발자국을 넷
+                    제로로 만드는 것이 목표입니다.</span
+                  >
+                </p>
+                <div class="modal-image">
+                  <img
+                    src="img/modal_on_track__ffuiyrxtiyum_large.jpg"
+                    alt="modalimg"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal type2" id="modal12">
+        <div class="modal-overlay"></div>
+        <div class="modal-frame">
+          <div class="modal-close-wrapper">
+            <button class="modal-close">
+              <i class="fa-solid fa-plus"></i>
+            </button>
+          </div>
+          <div class="modal-card">
+            <div class="modal-header">
+              <h4>개인정보 보호</h4>
+              <h1>당신의 데이터를<br />당신이 원하는 곳에서만.</h1>
+            </div>
+
+            <div class="modal-body">
+              <div class="content-wrapper layout-flex">
+                <p class="modaltxt">
+                  <span class="lead">혁신적인 개인정보 보호 기능.</span>
+                  <span class="desc"
+                    >Apple Intelligence는 온디바이스 처리를 통해 iPhone 기기
+                    자체에 통합되어 있습니다. '비공개 클라우드 컴퓨팅' 덕분에,
+                    Apple Silicon으로 구동되는 확장된 Apple 제작 서버 기반
+                    모델을 활용하여 더 복잡한 요청을 처리할 수 있습니다. 당신의
+                    개인정보도 여전히 안전하게 보호하면서 말이죠.</span
+                  >
+                </p>
+                <div class="modal-image">
+                  <img
+                    src="img/modal_privacy__bfcet6osbycy_large_2x.jpg"
+                    alt="modalimg"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="modal-body">
+              <div class="content-wrapper layout-flex2">
+                <div class="modal-image">
+                  <img
+                    src="img/modal_sign_in__eoc5cuolrgq6_large_2x.jpg"
+                    alt="modalimg"
+                  />
+                </div>
+                <p class="modaltxt is-inline">
+                  <span class="lead">로그인도 안전하게.</span>
+                  <span class="desc"
+                    >'암호' 앱 덕분에, 기기에 저장되어 있거나 iCloud 키체인과
+                    동기화된 계정 암호, 패스키, Wi‑Fi 암호, 이중 인증 코드에
+                    보다 손쉽게 액세스할 수 있습니다.</span
+                  >
+                </p>
+              </div>
+            </div>
+
+            <div class="modal-body">
+              <div class="content-wrapper layout-flex3">
+                <p class="modaltxt is-inline">
+                  <span class="lead">브라우징도 안심하고.</span>
+                  <span class="desc"
+                    >Safari의 '개인정보 보호 브라우징' 모드는 당신이 사용하지
+                    않는 브라우징 윈도우를 잠그고, 트래커가 해당 윈도우의
+                    웹페이지에서 로드되지 않도록 차단합니다. 그리고 웹 브라우징
+                    시에는 URL에 추가된 트래킹 요소들도 제거해 주죠.</span
+                  >
+                </p>
+                <div class="modal-image">
+                  <img
+                    src="img/modal_browse__bjh6absiugxe_large_2x.jpg"
+                    alt="modalimg"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="modal-body">
+              <div class="content-wrapper layout-flex4">
+                <div class="modal-image">
+                  <img
+                    src="img/modal_share__cp7lmx5xndzm_large_2x.jpg"
+                    alt="modalimg"
+                  />
+                </div>
+                <p class="modaltxt is-inline">
+                  <span class="lead">공유는 비공개로.</span>
+                  <span class="desc"
+                    >iMessage를 통해 전송하는 모든 메시지는 기기 간에 종단간
+                    암호화 기술로 보호되기 때문에, 당신이 보낸 메시지는 상대방만
+                    볼 수 있습니다. 또한, 'Mail 개인정보 보호' 기능은 당신의 IP
+                    주소를 숨겨줍니다. 덕분에 이메일 발신자가 당신의 위치를
+                    파악할 수 없게 되죠.</span
+                  >
+                </p>
+              </div>
+            </div>
+
+            <div class="modal-body">
+              <div class="content-wrapper layout-flex5">
+                <p class="modaltxt">
+                  <span class="lead">빠르고 안전한 결제 방식,</span>
+                  <span class="desc"
+                    ><span class="desc_sub">Apple Pay.</span> Apple Pay로 결제할
+                    때 카드 번호가 당신의 기기나 Apple 서버에 절대 저장되지
+                    않습니다. Apple을 통해 판매자에게 공유되는 일 역시 결코
+                    없죠.</span
+                  >
+                </p>
+                <div class="modal-image">
+                  <img
+                    src="img/modal_pay__53wlik447ya2_large_2x.jpg"
+                    alt="modalimg"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="modal type2" id="modal13">
+        <div class="modal-overlay"></div>
+        <div class="modal-frame">
+          <div class="modal-close-wrapper">
+            <button class="modal-close">
+              <i class="fa-solid fa-plus"></i>
+            </button>
+          </div>
+          <div class="modal-card">
+            <div class="modal-header">
+              <h4>안심 기능</h4>
+              <h1>요긴한 기능.<br />만일을 위한 대비.</h1>
+            </div>
+
+            <div class="modal-body">
+              <div class="content-wrapper layout-flex">
+                <div class="modal-image">
+                  <img
+                    src="img/modal_range__yrz5m709ofmu_large.jpg"
+                    alt="modalimg"
+                  />
+                </div>
+                <p class="modaltxt is-inline">
+                  <span class="lead">긴급한 상황, 도움이 필요할 때.</span>
+                  <span class="desc"
+                    >'충돌 감지' 기능은 심각한 자동차 충돌 사고 발생 시 이를
+                    감지해 당신 대신 응급 서비스에 연락해 줄 수 있습니다. 그리고
+                    '긴급 구조 요청' 기능을 통해 iPhone이 자동으로 응급 서비스에
+                    도움을 요청하고 당신의 위치를 공유해 줄 수도 있죠.</span
+                  >
+                </p>
+              </div>
+            </div>
+
+            <div class="modal-body">
+              <div class="content-wrapper layout-flex2">
+                <p class="modaltxt is-inline">
+                  <span class="lead">언제나 안심.</span>
+                  <span class="desc"
+                    >'나의 찾기'를 이용하여 당신의 위치를 친구들 및 가족과
+                    안전하게 공유할 수 있습니다. 그리고 '메시지' 앱에서는 당신이
+                    목적지에 안전하게 도착했다는 사실을 '안전 확인' 기능을
+                    이용해 자동으로 다른 사람에게 알려줄 수 있죠.</span
+                  >
+                </p>
+                <div class="modal-image">
+                  <img
+                    src="img/modal_reassurance__dgemw59kaeeu_large.jpg"
+                    alt="modalimg"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 끝! -->
+    </div>
+
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/custom.js"></script>
+  </body>
+</html>
